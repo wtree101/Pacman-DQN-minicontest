@@ -538,6 +538,8 @@ class PacmanDQN_defense(PacmanUtils_2,OffensiveReflexAgent):
                 score_change = gameState.getScore() - self.lastState.getScore() #排除对面的影响
                 Carrying_invader_now = 0
                 Carrying_invader_last = 0
+                invader_num_last = 0
+                invader_num_now = 0
                 
                 if self.isred:
                     invader_list = gameState.getBlueTeamIndices()
@@ -547,6 +549,8 @@ class PacmanDQN_defense(PacmanUtils_2,OffensiveReflexAgent):
                 for index in invader_list:
                     Carrying_invader_last += self.lastState.getAgentState(index).numCarrying
                     Carrying_invader_now += gameState.getAgentState(index).numCarrying
+                    Carrying_invader_last += self.lastState.getAgentState(index).isPacman
+                    Carrying_invader_now += self.lastState.getAgentState(index).isPacman
         
                 score_change = gameState.getScore() - self.lastState.getScore() #排除对面的影响
                 reward = (Carrying_invader_now -Carrying_invader_last) * (-2) + min(score_change,0)*8  + features['invaderDistance'] * (-0.02) 
