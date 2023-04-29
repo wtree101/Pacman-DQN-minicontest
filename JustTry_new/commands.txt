@@ -1,0 +1,8 @@
+python capture.py  -b baselineTeam   -n 10000  -x 10000 -l tinyCapture -r pacmanDQN_teacher
+python capture.py  -b dummyeam   -n 12000  -x 12000 -l tinyCapture -r pacmanDQN_my2
+
+python capture.py  -b pacmanDQN_my3   -n 5  -x 1  -r pacmanDQN_my3
+
+python -m debugpy --listen 5678 --wait-for-client capture.py  -b pacmanDQN_my3   -n 5  -x 1  -r pacmanDQN_my3
+
+python capture.py  -b myTeam   -n 15000  -x 15000 -r pacmanDQN_my4
