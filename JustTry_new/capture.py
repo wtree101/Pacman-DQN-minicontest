@@ -62,7 +62,7 @@ import sys, util, types, time, random, imp
 import keyboardAgents
 
 # If you change these, you won't affect the server, so you can't cheat
-KILL_POINTS = 0
+KILL_POINTS = 1
 # ***BEGIN REMOVED FOR CONTEST 2***
 # SONAR_NOISE_RANGE = 13 # Must be odd
 # SONAR_NOISE_VALUES = [i - (SONAR_NOISE_RANGE - 1)/2 for i in range(SONAR_NOISE_RANGE)]
@@ -675,6 +675,7 @@ class AgentRules:
   dumpFoodFromDeath = staticmethod(dumpFoodFromDeath)
 
   def checkDeath( state, agentIndex):
+    is_eaten = 0
     agentState = state.data.agentStates[agentIndex]
     if state.isOnRedTeam(agentIndex):
       otherTeam = state.getBlueTeamIndices()
@@ -690,8 +691,8 @@ class AgentRules:
           # award points to the other team for killing Pacmen
           if otherAgentState.scaredTimer <= 0:
             AgentRules.dumpFoodFromDeath(state, agentState, agentIndex)
-
-            score = KILL_POINTS
+            is_eaten = 1
+            score = KILL_POINTS #eaten by a ghost
             if state.isOnRedTeam(agentIndex):
               score = -score
             state.data.scoreChange += score
@@ -699,7 +700,7 @@ class AgentRules:
             agentState.configuration = agentState.start
             agentState.scaredTimer = 0
           else:
-            score = KILL_POINTS
+            score = -KILL_POINTS # eat a ghost
             if state.isOnRedTeam(agentIndex):
               score = -score
             state.data.scoreChange += score
@@ -732,6 +733,7 @@ class AgentRules:
             agentState.isPacman = False
             agentState.configuration = agentState.start
             agentState.scaredTimer = 0
+    return is_eaten
   checkDeath = staticmethod( checkDeath )
 
   def placeGhost(state, ghostState):

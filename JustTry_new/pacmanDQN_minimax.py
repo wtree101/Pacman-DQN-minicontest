@@ -26,7 +26,7 @@ from time import gmtime, strftime
 from collections import deque
 
 # model parameters
-model_trained = False
+model_trained = True
 tuned_from_network = True
 GAMMA = 0.95  # discount factor
 LR = 0.01     # learning rate
@@ -310,9 +310,23 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
 
         return move
     
-    def getValueFunction(self,state):
+    def getValueFunction(self,state,index_num=-1):
+        
         state_matrix = self.getStateMatrices(state)
-        if self.isred==0:
+        if index_num != -1:
+            myState = state.getAgentState(self.index)
+            pos = myState.configuration.getPosition()
+            cell = 0
+            state_matrix[7][-1-int(pos[1])][int(pos[0])] = cell
+
+            state_for_index = state.getAgentState(index_num)
+            pos = state_for_index.configuration.getPosition()
+            cell = 1
+            state_matrix[7][-1-int(pos[1])][int(pos[0])] = cell
+        else:
+            index_num = self.index
+            
+        if index_num in state.getBlueTeamIndices():
             temp_current_state = self.ReverseStateMatrices(state_matrix)
         else:
             temp_current_state = state_matrix.copy()
@@ -322,8 +336,8 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
         
         # get Qsa
         Q_found = self.policy_net(temp_current_state)        
-        Q_found =  self.Q_found.detach().cpu()
-        Q_found = self.Q_found.numpy()[0]
+        Q_found =  Q_found.detach().cpu()
+        Q_found = Q_found.numpy()[0]
         
         # store max Qsa
         return max(Q_found)
@@ -455,15 +469,15 @@ class PacmanDQN_defense(PacmanDQN):
             Q_max_for_action = -1000
             successor = self.getSuccessor(state, action)
             for invader in self.invader_list:
-                opposite = successor.agents[invader]
+                #opposite = successor.agents[invader]
                 
-                Q_max_for_action = max(Q_max_for_action,opposite.getValueFunction(successor))
+                Q_max_for_action = max(Q_max_for_action,self.getValueFunction(successor,invader))
             
             if Q_max_for_action < Q_min_total: #minimax
                 Q_min_total = Q_max_for_action
                 move = action
 
-            
+         
 
 
        # return action
@@ -475,3 +489,6 @@ class PacmanDQN_defense(PacmanDQN):
         #self.observationHistory.append((state,action)) #这里改写了，会加入一个动作
 
         return move
+    
+    def observationFunction(self, gameState):
+        return gameState 

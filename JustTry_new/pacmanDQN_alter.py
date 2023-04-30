@@ -24,9 +24,10 @@ import sys
 import pickle
 from time import gmtime, strftime
 from collections import deque
+from capture import AgentRules
 
 # model parameters
-model_trained = False
+model_trained = True
 tuned_from_network = True
 GAMMA = 0.95  # discount factor
 LR = 0.01     # learning rate
@@ -188,7 +189,9 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
                 #print(features['stop'])
                 last_myState = self.lastState.getAgentState(self.index)
                 score_change = gameState.getScore() - self.lastState.getScore() #排除对面的影响
-                reward = (myState.numCarrying -last_myState.numCarrying) * 2 + max(score_change,0)*8  + features['distanceToFood'] * (-0.02) + features['dividesDistance']*(-0.01)#+ features['check_died'] * (-10)
+                # if features['stop']==1:
+                #     print('stop')
+                reward = (myState.numCarrying -last_myState.numCarrying) * 2 + max(score_change,0)*8  + features['distanceToFood'] * (-0.02) + features['dividesDistance']*(-0.01) + features['stop']*(-1)#+ features['check_died'] * (-10)
                 #print('reward',reward)
                 #     self.last_reward = 50.    # ate a ghost 
                 # elif reward > 0:
@@ -540,6 +543,7 @@ class PacmanDQN_defense(PacmanUtils_2,OffensiveReflexAgent):
                 Carrying_invader_last = 0
                 invader_num_last = 0
                 invader_num_now = 0
+                #eaten_pacman = 0
                 
                 if self.isred:
                     invader_list = gameState.getBlueTeamIndices()
@@ -549,11 +553,23 @@ class PacmanDQN_defense(PacmanUtils_2,OffensiveReflexAgent):
                 for index in invader_list:
                     Carrying_invader_last += self.lastState.getAgentState(index).numCarrying
                     Carrying_invader_now += gameState.getAgentState(index).numCarrying
-                    Carrying_invader_last += self.lastState.getAgentState(index).isPacman
-                    Carrying_invader_now += self.lastState.getAgentState(index).isPacman
+                    #eaten_pacman += AgentRules.checkDeath(gameState,index)
+                    #if eaten_pacman>0:
+                    #print(eaten_pacman)
+                    
+                    invader_num_last += self.lastState.getAgentState(index).isPacman
+                    invader_num_now += gameState.getAgentState(index).isPacman
+                
         
                 score_change = gameState.getScore() - self.lastState.getScore() #排除对面的影响
-                reward = (Carrying_invader_now -Carrying_invader_last) * (-2) + min(score_change,0)*8  + features['invaderDistance'] * (-0.02) 
+                if (score_change>0) and (invader_num_now < invader_num_last): # eat a pacman
+                    score_change = 1
+                    #print('eat pacman!')
+                else:
+                    score_change = min(score_change,0)
+
+                reward = (Carrying_invader_now -Carrying_invader_last) * (-2) + score_change*8  + features['invaderDistance'] * (-0.02) + features['stop']*(-1)
+                #print(reward)
                 #print('reward',reward)
                 #     self.last_reward = 50.    # ate a ghost 
                 # elif reward > 0:
