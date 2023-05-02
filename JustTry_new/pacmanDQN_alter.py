@@ -22,12 +22,12 @@ import numpy as np
 import time
 import sys
 import pickle
-from time import gmtime, strftime
+from time import gmtime, strftime,localtime
 from collections import deque
 from capture import AgentRules
 
 # model parameters
-model_trained = True
+model_trained = False
 tuned_from_network = True
 GAMMA = 0.95  # discount factor
 LR = 0.01     # learning rate
@@ -39,9 +39,13 @@ start_training = 300 	   # start training at this episode
 #start_training = 32 	   # start training at this episode
 TARGET_REPLACE_ITER = 100  # update network step
 
+# decide training step
+
+
 epsilon_final = 0.1   # epsilon final
 #epsilon_step = 7500
-epsilon_step = 10000 + 2000
+epsilon_step = 25000
+begin_step = 20000
 
 def createTeam(firstIndex, secondIndex, isRed,
                first = 'PacmanDQN', second = 'PacmanDQN_defense',numTraining=0):
@@ -89,12 +93,16 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
             self.replay_mem = deque()
         else:
             if tuned_from_network == True:
-                self.episode_number = 2000   #start from some where.
-                self.policy_net = torch.load('pacman_policy_net_423.pt').to(self.device)
-                self.target_net = torch.load('pacman_target_net_423.pt').to(self.device)
+                self.episode_number = begin_step   #start from some where.
+                self.policy_net = torch.load('pacman_policy_net_offense.pt').to(self.device)
+                self.target_net = torch.load('pacman_target_net_offense.pt').to(self.device)
+                
                 try:
-                    with open("replay_mem.pkl", "rb") as f:
+                    with open("/home/twubi/game_data/replay_mem.pkl", "rb") as f:
                         self.replay_mem = pickle.load(f)
+                    print('load successful')
+                    global start_training
+                    start_training = 0
                 except:
                     self.replay_mem = deque()
             else:
@@ -141,7 +149,7 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
         self.Q_global = []  
 		
 		# open file to store information
-        self.f= open("data_dqn_427_offense_myTeam.txt","a")
+        self.f= open("data_dqn_51_offense_myTeam.txt","a")
         self.startEpisode()
     
     
@@ -337,7 +345,7 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
         if(self.counter % 10 == 0):
             self.f.write("Episode no = " + str(self.episode_number) + "; won: " + str(self.won) 
 		+ "; Q(s,a) = " + str(max(self.Q_global, default=float('nan'))) + "; reward = " +  str(self.episode_reward) + "; and epsilon = " 
-		+ str(self.epsilon) + ", win percentage = " + str(self.win_counter / 10.0) + ", " + str(strftime("%Y-%m-%d %H:%M:%S", gmtime())) + "\n")
+		+ str(self.epsilon) + ", win percentage = " + str(self.win_counter / 10.0) + ", " + str(strftime("%Y-%m-%d %H:%M:%S", localtime())) + "\n")
             self.win_counter = 0
         
         #self.f.close()  #否则整个结束运行了才能看到，很危险。
@@ -347,9 +355,11 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
             torch.save(self.policy_net, 'pacman_policy_net_offense.pt')
             torch.save(self.target_net, 'pacman_target_net_offense.pt')
             self.f.flush()
+
         if (self.counter % 1000==0):
-            with open("replay_mem.pkl", "wb") as f:
+            with open("/home/twubi/game_data/replay_mem.pkl", "wb") as f:
                 pickle.dump(self.replay_mem, f)
+            print("dump succes")
         
         if(self.episode_number % TARGET_REPLACE_ITER == 0):
             print("UPDATING target network")
@@ -434,17 +444,19 @@ class PacmanDQN_defense(PacmanUtils_2,OffensiveReflexAgent):
         #self.device = "cpu"
         self.episode_number = 0
         if(model_trained == True):
-            self.policy_net = torch.load('pacman_policy_net_10000_defense.pt',map_location=self.device).to(self.device)
-            self.target_net = torch.load('pacman_policy_net_10000_defense.pt',map_location=self.device).to(self.device)
+            self.policy_net = torch.load('pacman_policy_net_defense.pt',map_location=self.device).to(self.device)
+            self.target_net = torch.load('pacman_policy_net_defense.pt',map_location=self.device).to(self.device)
             self.replay_mem = deque()
         else:
             if tuned_from_network == True:
-                self.episode_number = 2000   #start from some where.
-                self.policy_net = torch.load('pacman_policy_net_423.pt').to(self.device)
-                self.target_net = torch.load('pacman_target_net_423.pt').to(self.device)
+                self.episode_number = begin_step  #start from some where.
+                self.policy_net = torch.load('pacman_policy_net_defense_430.pt').to(self.device)
+                self.target_net = torch.load('pacman_target_net_defense_430.pt').to(self.device)
                 try:
-                    with open("replay_mem.pkl", "rb") as f:
+                    with open("/home/twubi/game_data/replay_mem_defense.pkl", "rb") as f:
                         self.replay_mem = pickle.load(f)
+                    global start_training
+                    start_training = 0
                 except:
                     self.replay_mem = deque()
 
@@ -492,7 +504,7 @@ class PacmanDQN_defense(PacmanUtils_2,OffensiveReflexAgent):
         self.Q_global = []  
 		
 		# open file to store information
-        self.f= open("data_dqn_427_defense_myTeam.txt","a")
+        self.f= open("data_dqn_51_defense_myTeam.txt","a")
         self.startEpisode()
     
     
@@ -710,14 +722,14 @@ class PacmanDQN_defense(PacmanUtils_2,OffensiveReflexAgent):
         
 		# print episode information
         print("Episode no = " + str(self.episode_number) + "; won: " + str(self.won) 
-		+ "; Q(s,a) = " + str(max(self.Q_global, default=float('nan'))) + "; reward = " +  str(self.episode_reward) + "; and epsilon = " + str(self.epsilon))
+		+ "; Q(s,a) = " + str(max(self.Q_global, default=float('nan'))) + "; reward = " +  str(self.episode_reward) + "; and epsilon = " + str(self.epsilon),flush=True)
 		
 		# copy episode information to file
         self.counter += 1
         if(self.counter % 10 == 0):
             self.f.write("Episode no = " + str(self.episode_number) + "; won: " + str(self.won) 
 		+ "; Q(s,a) = " + str(max(self.Q_global, default=float('nan'))) + "; reward = " +  str(self.episode_reward) + "; and epsilon = " 
-		+ str(self.epsilon) + ", win percentage = " + str(self.win_counter / 10.0) + ", " + str(strftime("%Y-%m-%d %H:%M:%S", gmtime())) + "\n")
+		+ str(self.epsilon) + ", win percentage = " + str(self.win_counter / 10.0) + ", " + str(strftime("%Y-%m-%d %H:%M:%S", localtime())) + "\n")
             self.win_counter = 0
         
         #self.f.close()  #否则整个结束运行了才能看到，很危险。
@@ -728,7 +740,7 @@ class PacmanDQN_defense(PacmanUtils_2,OffensiveReflexAgent):
             torch.save(self.target_net, 'pacman_target_net_defense.pt')
             self.f.flush()
         if (self.counter % 1000==0):
-            with open("replay_mem_defense.pkl", "wb") as f:
+            with open("/home/twubi/game_data/replay_mem_defense.pkl", "wb") as f:
                 pickle.dump(self.replay_mem, f)
         
         if(self.episode_number % TARGET_REPLACE_ITER == 0):

@@ -9,4 +9,8 @@ python capture.py  -b myTeam   -n 15000  -x 15000 -r pacmanDQN_my4
 
 python capture.py  -b baselineTeam   -n 5  -x 1  -r pacmanDQN_minimax
 
-python capture.py  -b baselineTeam   -n 5  -x 1  -r pacmanDQN_alter
+python capture.py  -b baselineTeam   -n 5000  -x 5000  -r pacmanDQN_alter
+nohup python capture.py -b myTeam -n 5000 -x 5000 -r pacmanDQN_alter > output.log &
+
+
+nohup python capture.py -b baselineTeam -n 5000 -x 5000 -r pacmanDQN_alter &
