@@ -14,3 +14,20 @@ nohup python capture.py -b myTeam -n 5000 -x 5000 -r pacmanDQN_alter > output.lo
 
 
 nohup python capture.py -b baselineTeam -n 5000 -x 5000 -r pacmanDQN_alter &
+
+
+python -m debugpy --listen 5678 --wait-for-client capture2.py  -b pacmanDQN_alter_compete   -n 5  -x 1  -r pacmanDQN_alter_compete
+
+connect ECONNREFUSED 0.0.0.0:5679
+
+python -m debugpy --listen 127.0.0.1:48477 --wait-for-client capture2.py  -b pacmanDQN_alter_compete   -n 5  -x 1  -r pacmanDQN_alter_compete
+
+nohup python capture2.py  -b pacmanDQN_alter_compete   -n 1000  -x 1000  -r pacmanDQN_alter_compete > output.log &
+
+python -m debugpy --listen 0.0.0.0:5678 --wait-for-client capture2.py  -b pacmanDQN_alter_compete   -n 1000  -x 1000  -r pacmanDQN_alter_compete 
+
+nohup python capture2.py  -b pacmanDQN_alter_compete   -n 15000  -x 15000  -r pacmanDQN_alter_compete > output.log &
+
+1675574
+
+python -m debugpy --listen 0.0.0.0:5678 --wait-for-client capture2.py  -b pacmanDQN_alter_compete   -n 15000  -x 15000  -r pacmanDQN_alter_compete > output3.log &

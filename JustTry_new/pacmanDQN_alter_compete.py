@@ -24,12 +24,14 @@ import sys
 import pickle
 from time import gmtime, strftime,localtime
 from collections import deque
-from capture import AgentRules
+from capture2 import AgentRules
 
 # model parameters
 model_trained = False
 tuned_from_network = True
 train_together = True
+TRAIN_STEP = 500
+epsilon_begin = 0.4
 GAMMA = 0.95  # discount factor
 LR = 0.01     # learning rate
 
@@ -49,7 +51,7 @@ epsilon_step = 25000
 begin_step = 15000
 
 def createTeam(firstIndex, secondIndex, isRed,
-               first = 'PacmanDQN', second = 'PacmanDQN_defense',global_policy_net_offense=None, global_target_net_offense=None,global_policy_net_defense=None,global_target_net_defense=None, global_replay_memory_offense=None,global_replay_memory_defense=None,numTraining=0):
+               first = 'PacmanDQN', second = 'PacmanDQN_defense',globals_dict={},numTraining=0):
   """
   This function should return a list of two agents that will form the
   team, initialized using firstIndex and secondIndex as their agent
@@ -66,7 +68,9 @@ def createTeam(firstIndex, secondIndex, isRed,
   """
 
   # The following line is an example only; feel free to change it.
-  return [eval(first)(firstIndex,global_policy_net_offense,global_target_net_offense,global_replay_memory_offense), eval(second)(secondIndex,global_policy_net_defense,global_target_net_defense,global_replay_memory_defense)]
+  #return [eval(first)(firstIndex,global_policy_net_offense,global_target_net_offense,global_replay_memory_offense), eval(second)(secondIndex,global_policy_net_defense,global_target_net_defense,global_replay_memory_defense)]
+  return [eval(first)(firstIndex, globals_dict["global_policy_net_offense"], globals_dict["global_target_net_offense"], globals_dict["global_replay_memory_offense"]), eval(second)(secondIndex, globals_dict["global_policy_net_defense"], globals_dict["global_target_net_defense"], globals_dict["global_replay_memory_defense"])]
+
 
 class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
     def __init__(self,index,global_policy_net,global_target_net,global_replay_memory,numTraining=0): #再写了一个重构函数
@@ -94,9 +98,9 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
             self.replay_mem = deque()
         else:
             if tuned_from_network == True:
-                self.episode_number = begin_step   #start from some where.
-                self.policy_net = torch.load('pacman_policy_net_offense.pt').to(self.device)
-                self.target_net = torch.load('pacman_target_net_offense.pt').to(self.device)
+                #self.episode_number = begin_step   #start from some where.
+                self.policy_net = torch.load('pacman_policy_net_offense_51.pt').to(self.device)
+                self.target_net = torch.load('pacman_target_net_offense_51.pt').to(self.device)
                 
                 # try:
                 #     with open("/home/twubi/game_data/replay_mem.pkl", "rb") as f:
@@ -117,6 +121,9 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
             self.global_target_net = global_target_net
             self.global_policy_net.float()
             self.global_target_net.float()
+            print("ID of global_replay_memory:", id(global_replay_memory))
+            print("ID of global_policy_net:", id(global_policy_net))
+            print("ID of global_target_net:", id(global_target_net))
 
 
         
@@ -159,11 +166,21 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
         self.Q_global = []  
 		
 		# open file to store information
-        self.f= open("data_dqn_431_offense_myTeam.txt","a")
+        self.f= open("data_dqn_53_offense_alter.txt","a")
         self.startEpisode()
     
     
-    
+    def get_epsilon(self):
+        if self.isred:
+            #iter_now = (self.episode_number + TRAIN_STEP) % (2*TRAIN_STEP)
+            #iter_now = self.episode_number % (2*TRAIN_STEP)
+            iter_now = self.episode_number % (TRAIN_STEP)
+            return max(epsilon_begin*(1-iter_now/(TRAIN_STEP)),0)
+        else:
+            iter_now = self.episode_number % (2*TRAIN_STEP)
+            return max(epsilon_begin/2*(1-iter_now/(2*TRAIN_STEP)),0)
+            
+       #return max(epsilon_begin*(1-iter_now/(2*TRAIN_STEP)),0)
     def registerInitialState(self, gameState): #defined in Pacman utils
         PacmanUtils.registerInitialState(self,gameState) #也就是CaptureAgent的重构函数
         OffensiveReflexAgent.registerInitialState(self,gameState)
@@ -207,6 +224,8 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
                 #print(features['stop'])
                 last_myState = self.lastState.getAgentState(self.index)
                 score_change = gameState.getScore() - self.lastState.getScore() #排除对面的影响
+                if self.isred==0:
+                    score_change = -score_change
                 # if features['stop']==1:
                 #     print('stop')
                 reward = (myState.numCarrying -last_myState.numCarrying) * 2 + max(score_change,0)*8  + features['distanceToFood'] * (-0.02) + features['dividesDistance']*(-0.01) + features['stop']*(-1)#+ features['check_died'] * (-10)
@@ -246,7 +265,8 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
 
         # update epsilon
         if(model_trained == False):
-            self.epsilon = max(epsilon_final, 1.00 - float(self.episode_number) / float(epsilon_step))
+            #self.epsilon = max(epsilon_final, 1.00 - float(self.episode_number) / float(epsilon_step))
+            self.epsilon = self.get_epsilon()
             # if tuned_from_network==True:
             #     self.epsilon = 0.1
         self.lastState = gameState #还是需要存储，不然reward没有计算
@@ -351,11 +371,12 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
 		+ "; Q(s,a) = " + str(max(self.Q_global, default=float('nan'))) + "; reward = " +  str(self.episode_reward) + "; and epsilon = " + str(self.epsilon))
 		
 		# copy episode information to file
+        win_rate = self.win_counter / 10.0
         self.counter += 1
         if(self.counter % 10 == 0):
             self.f.write(str(self.isred) + "Episode no = " + str(self.episode_number) + "; won: " + str(self.won) 
 		+ "; Q(s,a) = " + str(max(self.Q_global, default=float('nan'))) + "; reward = " +  str(self.episode_reward) + "; and epsilon = " 
-		+ str(self.epsilon) + ", win percentage = " + str(self.win_counter / 10.0) + ", " + str(strftime("%Y-%m-%d %H:%M:%S", localtime())) + "\n")
+		+ str(self.epsilon) + ", win percentage = " + str(win_rate) + ", " + str(strftime("%Y-%m-%d %H:%M:%S", localtime())) + "\n")
             self.win_counter = 0
         
         #self.f.close()  #否则整个结束运行了才能看到，很危险。
@@ -365,25 +386,27 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
             if self.isred==1:
                 torch.save(self.global_policy_net, 'pacman_policy_net_offense_global.pt')
                 torch.save(self.global_target_net, 'pacman_target_net_offense_global.pt')
+                print('Save offensive net')
             self.f.flush()
 
-        if (self.counter % 1000==0):  #get update from global
+        if (self.counter % TRAIN_STEP==0):  #get update from global
             with open("/home/twubi/game_data/replay_mem.pkl", "wb") as f:
                 pickle.dump(self.replay_mem, f)
             print("dump succes")
-            if self.isred==1 and int(self.counter/1000)%2 ==1:
-                self.policy_net = torch.load('pacman_policy_net_offense_global.pt').to(self.device)
-                self.target_net = torch.load('pacman_target_net_offense_global.pt').to(self.device)
-            if self.isred==0 and int(self.counter/1000)%2 ==0:
-                self.policy_net = torch.load('pacman_policy_net_offense_global.pt').to(self.device)
-                self.target_net = torch.load('pacman_target_net_offense_global.pt').to(self.device)
+            if  win_rate<0.5:
+                if self.isred==1 and int(self.counter/TRAIN_STEP)%2 ==1:
+                    
+                    self.policy_net = torch.load('pacman_policy_net_offense_global.pt').to(self.device)
+                    self.target_net = torch.load('pacman_target_net_offense_global.pt').to(self.device)
+                    print("UPDATING red network")
+                if self.isred==0 and int(self.counter/TRAIN_STEP)%2 ==0:
+                    self.policy_net = torch.load('pacman_policy_net_offense_global.pt').to(self.device)
+                    self.target_net = torch.load('pacman_target_net_offense_global.pt').to(self.device)
+                    print("UPDATING blue network")
 
-
-
-        
-        if(self.episode_number % TARGET_REPLACE_ITER == 0):
-            print("UPDATING target network")
-            self.target_net.load_state_dict(self.policy_net.state_dict())
+        # if(self.episode_number % TARGET_REPLACE_ITER == 0):
+        #     print("UPDATING target network")
+        #     self.target_net.load_state_dict(self.policy_net.state_dict())
 
     def train(self):
         if (self.local_cnt > start_training):
@@ -464,14 +487,14 @@ class PacmanDQN_defense(PacmanUtils_2,OffensiveReflexAgent):
         #self.device = "cpu"
         self.episode_number = 0
         if(model_trained == True):
-            self.policy_net = torch.load('pacman_policy_net_defense.pt',map_location=self.device).to(self.device)
-            self.target_net = torch.load('pacman_target_net_defense.pt',map_location=self.device).to(self.device)
+            self.policy_net = torch.load('pacman_policy_net_defense_51.pt',map_location=self.device).to(self.device)
+            self.target_net = torch.load('pacman_target_net_defense_51.pt',map_location=self.device).to(self.device)
             self.replay_mem = deque()
         else:
             if tuned_from_network == True:
-                self.episode_number = begin_step  #start from some where.
-                self.policy_net = torch.load('pacman_policy_net_defense_430.pt').to(self.device)
-                self.target_net = torch.load('pacman_target_net_defense_430.pt').to(self.device)
+                #self.episode_number = begin_step  #start from some where.
+                self.policy_net = torch.load('pacman_policy_net_defense_51.pt').to(self.device)
+                self.target_net = torch.load('pacman_target_net_defense_51.pt').to(self.device)
                 # try:
                 #     with open("/home/twubi/game_data/replay_mem_defense.pkl", "rb") as f:
                 #         self.replay_mem = pickle.load(f)
@@ -493,6 +516,9 @@ class PacmanDQN_defense(PacmanUtils_2,OffensiveReflexAgent):
             self.replay_mem = global_replay_memory
             self.global_policy_net = global_policy_net
             self.global_target_net = global_target_net 
+            print("ID of global_replay_memory:", id(global_replay_memory))
+            print("ID of global_policy_net:", id(global_policy_net))
+            print("ID of global_target_net:", id(global_target_net))
         
         # init optim
         self.optim = torch.optim.RMSprop(self.policy_net.parameters(), lr=0.00025, alpha=0.95, eps=0.01)
@@ -528,10 +554,19 @@ class PacmanDQN_defense(PacmanUtils_2,OffensiveReflexAgent):
         self.Q_global = []  
 		
 		# open file to store information
-        self.f= open("data_dqn_431_defense_myTeam.txt","a")
+        self.f= open("data_dqn_53_defense_alter.txt","a")
         self.startEpisode()
     
     
+    def get_epsilon(self):
+        if self.isred:
+            #iter_now = (self.episode_number + TRAIN_STEP) % (2*TRAIN_STEP)
+            #iter_now = self.episode_number % (2*TRAIN_STEP)
+            iter_now = self.episode_number % (TRAIN_STEP)
+            return max(epsilon_begin*(1-iter_now/(TRAIN_STEP)),0)
+        else:
+            iter_now = self.episode_number % (2*TRAIN_STEP)
+            return max(epsilon_begin/2*(1-iter_now/(2*TRAIN_STEP)),0)
     
     def registerInitialState(self, gameState): #defined in Pacman utils
         PacmanUtils.registerInitialState(self,gameState) #也就是CaptureAgent的重构函数
@@ -598,6 +633,8 @@ class PacmanDQN_defense(PacmanUtils_2,OffensiveReflexAgent):
                 
         
                 score_change = gameState.getScore() - self.lastState.getScore() #排除对面的影响
+                if self.isred==0:
+                    score_change = -score_change
                 if (score_change>0) and (invader_num_now < invader_num_last): # eat a pacman
                     score_change = 1
                     #print('eat pacman!')
@@ -642,7 +679,8 @@ class PacmanDQN_defense(PacmanUtils_2,OffensiveReflexAgent):
 
         # update epsilon
         if(model_trained == False):
-            self.epsilon = max(epsilon_final, 1.00 - float(self.episode_number) / float(epsilon_step))
+            #self.epsilon = max(epsilon_final, 1.00 - float(self.episode_number) / float(epsilon_step))
+            self.epsilon = self.get_epsilon()
             # if tuned_from_network==True:
             #     self.epsilon = 0.1
         self.lastState = gameState #还是需要存储，不然reward没有计算
@@ -766,21 +804,23 @@ class PacmanDQN_defense(PacmanUtils_2,OffensiveReflexAgent):
                 torch.save(self.global_target_net, 'pacman_target_net_defense_global.pt')
             self.f.flush()
 
-        if (self.counter % 1000==0):  #get update from global
+        if (self.counter % TRAIN_STEP==0):  #get update from global
             if self.isred==1:
                 with open("/home/twubi/game_data/replay_mem_defense.pkl", "wb") as f:
                     pickle.dump(self.replay_mem, f)
             print("dump succes")
-            if self.isred==1 and int(self.counter/1000)%2 ==1:
+            if self.isred==1 and int(self.counter/TRAIN_STEP)%2 ==1:
                 self.policy_net = torch.load('pacman_policy_net_defense_global.pt').to(self.device)
                 self.target_net = torch.load('pacman_target_net_defense_global.pt').to(self.device)
-            if self.isred==0 and int(self.counter/1000)%2 ==0:
+                print("Update red network")
+            if self.isred==0 and int(self.counter/TRAIN_STEP)%2 ==0:
                 self.policy_net = torch.load('pacman_policy_net_defense_global.pt').to(self.device)
                 self.target_net = torch.load('pacman_target_net_defense_global.pt').to(self.device)
+                print("Update blue network")
         
-        if(self.episode_number % TARGET_REPLACE_ITER == 0):
-            print("UPDATING target network")
-            self.target_net.load_state_dict(self.policy_net.state_dict())
+        # if(self.episode_number % TARGET_REPLACE_ITER == 0):
+        #     print("UPDATING target network")
+        #     self.target_net.load_state_dict(self.policy_net.state_dict())
 
     def train(self):
         if (self.local_cnt > start_training):

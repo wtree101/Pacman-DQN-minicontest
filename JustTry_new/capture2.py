@@ -62,7 +62,18 @@ import sys, util, types, time, random, imp
 import keyboardAgents
 import torch
 import pickle
+import debugpy
+import os
+#from importlib.machinery import SourceFileLoader
+import importlib.util
+from collections import deque
 
+#os.environ['PYDEVD_WARN_OLD_API'] = 'false'
+
+# debugpy.listen(("127.0.0.1", 5678))
+# print("Waiting for debugger attach...")
+# debugpy.wait_for_client()
+# print("Debugger attached!")
 # If you change these, you won't affect the server, so you can't cheat
 KILL_POINTS = 1
 # ***BEGIN REMOVED FOR CONTEST 2***
@@ -78,18 +89,16 @@ DUMP_FOOD_ON_DEATH = True # if we have the gameplay element that dumps dots on d
 SCARED_TIME = 40
 CRASH_PENALTY = 100 # the penalty for crashing (due to timeout or exceptions)
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-global_policy_net_offense =  torch.load('pacman_policy_net_offense.pt',map_location=device).to(device)
-global_target_net_offense =  torch.load('pacman_target_net_offense.pt',map_location=device).to(device)
-global_policy_net_defense =  torch.load('pacman_policy_net_defense.pt',map_location=device).to(device)
-global_target_net_defense =  torch.load('pacman_target_net_defense.pt',map_location=device).to(device)
-with open("/home/twubi/game_data/replay_mem_defense.pkl", "rb") as f:
-  global_replay_memory_defense = pickle.load(f)
-with open("/home/twubi/game_data/replay_mem.pkl", "rb") as f:
-  global_replay_memory_offense = pickle.load(f)
+
 # ***BEGIN REMOVED FOR CONTEST 2***
 # def noisyDistance(pos1, pos2):
 #   return int(util.manhattanDistance(pos1, pos2) + random.choice(SONAR_NOISE_VALUES))
 # ***END REMOVED FOR CONTEST 2***
+
+
+
+
+  
 
 ###################################################
 # YOUR INTERFACE TO THE PACMAN WORLD: A GameState #
@@ -866,22 +875,47 @@ def readCommand( argv ):
   # Special case: recorded games don't use the runGames method or args structure
   if options.replay != None:
     print('Replaying recorded game %s.' % options.replay)
-    import pickle
+    #import pickle
     recorded = pickle.load(open(options.replay, 'rb'))
     recorded['display'] = args['display']
     replayGame(**recorded)
     sys.exit(0)
 
   # Choose a pacman agent
+    
+  global_vars = {
+  'global_policy_net_offense': torch.load('pacman_policy_net_offense_51.pt',map_location=device).to(device),
+  'global_target_net_offense': torch.load('pacman_target_net_offense_51.pt',map_location=device).to(device),
+  'global_policy_net_defense': torch.load('pacman_policy_net_defense_51.pt',map_location=device).to(device),
+  'global_target_net_defense': torch.load('pacman_target_net_defense_51.pt',map_location=device).to(device),
+  'global_replay_memory_defense': None,
+  'global_replay_memory_offense': None
+  }
+  try:
+    with open("/home/twubi/game_data/replay_mem_defense.pkl", "rb") as f:
+      global_vars['global_replay_memory_defense'] = pickle.load(f)
+
+    with open("/home/twubi/game_data/replay_mem.pkl", "rb") as f:
+      global_vars['global_replay_memory_offense'] = pickle.load(f)
+  except:
+    global_vars['global_replay_memory_defense'] = deque()
+    global_vars['global_replay_memory_offense'] = deque()
+
+
+  print("Global variable id:")
+  for name, var in global_vars.items():
+    print(f"{name}: {id(var)}")
+
+    
   redArgs, blueArgs = parseAgentArgs(options.redOpts), parseAgentArgs(options.blueOpts)
   if options.numTraining > 0:
     redArgs['numTraining'] = options.numTraining
     blueArgs['numTraining'] = options.numTraining
   nokeyboard = options.textgraphics or options.quiet or options.numTraining > 0
   print('\nRed team %s with %s:' % (options.red, redArgs))
-  redAgents = loadAgents(True, options.red, nokeyboard, redArgs)
+  redAgents = loadAgents(True, options.red, nokeyboard, redArgs,global_vars)
   print('\nBlue team %s with %s:' % (options.blue, blueArgs))
-  blueAgents = loadAgents(False, options.blue, nokeyboard, blueArgs)
+  blueAgents = loadAgents(False, options.blue, nokeyboard, blueArgs,global_vars)
   args['agents'] = sum([list(el) for el in zip(redAgents, blueAgents)],[]) # list of agents
 
   numKeyboardAgents = 0
@@ -929,13 +963,22 @@ def randomLayout(seed = None):
   return mazeGenerator.generateMaze(seed)
 
 import traceback
-def loadAgents(isRed, factory, textgraphics, cmdLineArgs):
+
+
+
+def loadAgents(isRed, factory, textgraphics, cmdLineArgs,global_vars):
   "Calls agent factories and returns lists of agents"
   try:
     if not factory.endswith(".py"):
       factory += ".py"
 
-    module = imp.load_source('player' + str(int(isRed)), factory)
+    #module = imp.load_source('player' + str(int(isRed)), factory)
+    #module = SourceFileLoader('player' + str(int(isRed)), factory).load_module()
+   
+    spec = importlib.util.spec_from_file_location('player' + str(int(isRed)), factory)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+
   except (NameError, ImportError):
     print('Error: The team "' + factory + '" could not be loaded! ', file=sys.stderr)
     traceback.print_exc()
@@ -961,7 +1004,7 @@ def loadAgents(isRed, factory, textgraphics, cmdLineArgs):
   if not isRed:
     indexAddend = 1
   indices = [2*i + indexAddend for i in range(2)]
-  return createTeamFunc(indices[0], indices[1], isRed, global_policy_net_offense = global_policy_net_offense, global_target_net_offense = global_target_net_offense,global_policy_net_defense = global_policy_net_defense,global_target_net_defense = global_target_net_defense, global_replay_memory_offense= global_replay_memory_offense,global_replay_memory_defense= global_replay_memory_defense,**args)
+  return createTeamFunc(indices[0], indices[1], isRed,**args,globals_dict = global_vars)
 
 def replayGame( layout, agents, actions, display, length, redTeamName, blueTeamName ):
     rules = CaptureRules()
