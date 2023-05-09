@@ -636,7 +636,7 @@ class PacmanDQN_defense(PacmanUtils_2,OffensiveReflexAgent):
                 if self.isred==0:
                     score_change = -score_change
                 if (score_change>0) and (invader_num_now < invader_num_last): # eat a pacman
-                    score_change = 1
+                    score_change = 5
                     #print('eat pacman!')
                 else:
                     score_change = min(score_change,0)

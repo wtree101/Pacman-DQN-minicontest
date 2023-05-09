@@ -1,0 +1,74 @@
+/import/home2/twubi/pacman/JustTry_new/capture2.py:61: DeprecationWarning: the imp module is deprecated in favour of importlib and slated for removal in Python 3.12; see the module's documentation for alternative uses
+  import sys, util, types, time, random, imp
+Global variable id:
+global_policy_net_offense: 140059088175632
+global_target_net_offense: 140059088179536
+global_policy_net_defense: 140059088190032
+global_target_net_defense: 140059088261840
+global_replay_memory_defense: 140059221622848
+global_replay_memory_offense: 140059221625008
+
+Red team pacmanDQN_alter_compete2 with {'numTraining': 1}:
+Loading Team: pacmanDQN_alter_compete2.py
+Arguments: {'numTraining': 1}
+cap 0
+Started Pacman DQN algorithm
+Training model
+ID of global_replay_memory: 140059221625008
+ID of global_policy_net: 140059088175632
+ID of global_target_net: 140059088179536
+cap 0
+Started Pacman DQN algorithm
+Training model
+ID of global_replay_memory: 140059221622848
+ID of global_policy_net: 140059088190032
+ID of global_target_net: 140059088261840
+
+Blue team pacmanDQN_alter_compete with {'numTraining': 1}:
+Loading Team: pacmanDQN_alter_compete.py
+Arguments: {'numTraining': 1}
+cap 0
+Started Pacman DQN algorithm
+Training model
+ID of global_replay_memory: 140059221625008
+ID of global_policy_net: 140059088175632
+ID of global_target_net: 140059088179536
+cap 0
+Started Pacman DQN algorithm
+Training model
+ID of global_replay_memory: 140059221622848
+ID of global_policy_net: 140059088190032
+ID of global_target_net: 140059088261840
+Playing 1 training games
+Red team starts
+Traceback (most recent call last):
+  File "/import/home2/twubi/pacman/JustTry_new/capture2.py", line 1092, in <module>
+    games = runGames(**options)
+            ^^^^^^^^^^^^^^^^^^^
+  File "/import/home2/twubi/pacman/JustTry_new/capture2.py", line 1047, in runGames
+    g.run()
+  File "/import/home2/twubi/pacman/JustTry_new/game.py", line 686, in run
+    action = agent.getAction(observation)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/import/home2/twubi/pacman/JustTry_new/pacmanDQN_alter_compete2.py", line 693, in getAction
+    move = self.getMove(state)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/import/home2/twubi/pacman/JustTry_new/pacmanDQN_alter_compete2.py", line 730, in getMove
+    self.Q_found = self.policy_net(temp_current_state)        
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/twubi/.conda/envs/pytorch/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1194, in _call_impl
+    return forward_call(*input, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/import/home2/twubi/pacman/JustTry_new/DQN.py", line 52, in forward
+    x = F.relu(self.conv1(x))
+               ^^^^^^^^^^^^^
+  File "/home/twubi/.conda/envs/pytorch/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1194, in _call_impl
+    return forward_call(*input, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/twubi/.conda/envs/pytorch/lib/python3.11/site-packages/torch/nn/modules/conv.py", line 463, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/twubi/.conda/envs/pytorch/lib/python3.11/site-packages/torch/nn/modules/conv.py", line 459, in _conv_forward
+    return F.conv2d(input, weight, bias, self.stride,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
