@@ -884,10 +884,10 @@ def readCommand( argv ):
   # Choose a pacman agent
     
   global_vars = {
-  'global_policy_net_offense': torch.load('pacman_policy_net_offense_51.pt',map_location=device).to(device),
-  'global_target_net_offense': torch.load('pacman_target_net_offense_51.pt',map_location=device).to(device),
-  'global_policy_net_defense': torch.load('pacman_policy_net_defense_51.pt',map_location=device).to(device),
-  'global_target_net_defense': torch.load('pacman_target_net_defense_51.pt',map_location=device).to(device),
+  'global_policy_net_offense': torch.load('pacman_policy_net_offense_global_57.pt',map_location=device).to(device),
+  'global_target_net_offense': torch.load('pacman_target_net_offense_global_57.pt',map_location=device).to(device),
+  'global_policy_net_defense': torch.load('pacman_policy_net_defense_global_57.pt',map_location=device).to(device),
+  'global_target_net_defense': torch.load('pacman_target_net_defense_global_57.pt',map_location=device).to(device),
   'global_replay_memory_defense': None,
   'global_replay_memory_offense': None
   }

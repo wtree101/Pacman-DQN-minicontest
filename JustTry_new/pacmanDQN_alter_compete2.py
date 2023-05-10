@@ -94,7 +94,7 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
         self.episode_number = 0
         self.loss = 0
         if(model_trained == True):
-            if (self.index==0 or self.index==2):
+            if (self.index==0 or self.index==1):
                 self.policy_net = torch.load('pacman_policy_net_425.pt',map_location=self.device).to(self.device)
                 self.target_net = torch.load('pacman_policy_net_425.pt',map_location=self.device).to(self.device)
             else:
@@ -104,7 +104,7 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
         else:
             if tuned_from_network == True:
                 #self.episode_number = begin_step   #start from some where.
-                if (self.index==0 or self.index==2):
+                if (self.index==0 or self.index==1):
                     self.policy_net = torch.load('pacman_policy_net_offense_51.pt').to(self.device)
                     self.target_net = torch.load('pacman_target_net_offense_51.pt').to(self.device)
                 else:
@@ -167,10 +167,10 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
         self.Q_global = []  
 		
 		# open file to store information
-        if (self.index==0 or self.index==2):
-            self.f= open("data_dqn_53_offense_alter.txt","a")
+        if(self.index==0 or self.index==1):
+            self.f= open("data_dqn_59_offense_alter.txt","a")
         else:
-            self.f= open("data_dqn_53_defense_alter.txt","a")
+            self.f= open("data_dqn_59_defense_alter.txt","a")
         self.startEpisode()
     
     
@@ -372,7 +372,7 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
         
 		# print episode information
         print("Episode no = " + str(self.episode_number) + "; won: " + str(self.won) 
-		+ "; Q(s,a) = " + str(max(self.Q_global, default=float('nan'))) + "; reward = " +  str(self.episode_reward) + "; and epsilon = " + str(self.epsilon)+ ", loss = "+ str(self.loss.item()))
+		+ "; Q(s,a) = " + str(max(self.Q_global, default=float('nan'))) + "; reward = " +  str(self.episode_reward) + "; and epsilon = " + str(self.epsilon)+ ", loss = "+ str(self.loss.item()),flush=True)
 		
 		# copy episode information to file
         win_rate = self.win_counter / 10.0
@@ -388,7 +388,7 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
         if(self.counter % 100 == 0):  #save global . only save global at red team?
             # save model
             if self.isred==1:
-                if (self.index==0 or self.index==2):
+                if (self.index==0 or self.index==1):
                     torch.save(self.global_policy_net, 'pacman_policy_net_offense_global.pt')
                     torch.save(self.global_target_net, 'pacman_target_net_offense_global.pt')
                     print('Save offensive net')
@@ -407,7 +407,7 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
             print("dump succes")
             if  win_rate<0.5:
                 if self.isred==1 and int(self.counter/TRAIN_STEP)%2 ==1:
-                    if (self.index==0 or self.index==2):
+                    if (self.index==0 or self.index==1):
                         self.policy_net = torch.load('pacman_policy_net_offense_global.pt').to(self.device)
                         self.target_net = torch.load('pacman_target_net_offense_global.pt').to(self.device)
                     else:
@@ -416,7 +416,7 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
                         
                     print("UPDATING red network")
                 if self.isred==0 and int(self.counter/TRAIN_STEP)%2 ==0:
-                    if (self.index==0 or self.index==2):
+                    if (self.index==0 or self.index==1):
                         self.policy_net = torch.load('pacman_policy_net_offense_global.pt').to(self.device)
                         self.target_net = torch.load('pacman_target_net_offense_global.pt').to(self.device)
                     else:
@@ -539,7 +539,7 @@ class PacmanDQN_defense(PacmanDQN,PacmanUtils_2,OffensiveReflexAgent):
                 else:
                     score_change = min(score_change,0)
 
-                reward = (Carrying_invader_now -Carrying_invader_last) * (-2) + score_change*8  + features['invaderDistance'] * (-0.02) + features['stop']*(-1)
+                reward = max(Carrying_invader_now -Carrying_invader_last,0) * (-2) + score_change*8  + features['invaderDistance'] * (-0.02) + features['stop']*(-1)
                 #print(reward)
                 #print('reward',reward)
                 #     self.last_reward = 50.    # ate a ghost 
