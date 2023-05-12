@@ -105,11 +105,11 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
             if tuned_from_network == True:
                 #self.episode_number = begin_step   #start from some where.
                 if (self.index==0 or self.index==1):
-                    self.policy_net = torch.load('pacman_policy_net_offense_51.pt').to(self.device)
-                    self.target_net = torch.load('pacman_target_net_offense_51.pt').to(self.device)
+                    self.policy_net = torch.load('pacman_policy_net_offense_511.pt').to(self.device)
+                    self.target_net = torch.load('pacman_target_net_offense_511.pt').to(self.device)
                 else:
-                    self.policy_net = torch.load('pacman_policy_net_defense_51.pt',map_location=self.device).to(self.device)
-                    self.target_net = torch.load('pacman_target_net_defense_51.pt',map_location=self.device).to(self.device)
+                    self.policy_net = torch.load('pacman_policy_net_defense_511.pt',map_location=self.device).to(self.device)
+                    self.target_net = torch.load('pacman_target_net_defense_511.pt',map_location=self.device).to(self.device)
 
             else:
                 self.policy_net = DQN().to(self.device)
@@ -168,21 +168,28 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
 		
 		# open file to store information
         if(self.index==0 or self.index==1):
-            self.f= open("data_dqn_59_offense_alter.txt","a")
+            self.f= open("data_dqn_512_offense_alter.txt","a")
         else:
-            self.f= open("data_dqn_59_defense_alter.txt","a")
+            self.f= open("data_dqn_512_defense_alter.txt","a")
         self.startEpisode()
     
     
     def get_epsilon(self):
+        is_training = int(self.episode_number / (TRAIN_STEP))
         if self.isred:
             #iter_now = (self.episode_number + TRAIN_STEP) % (2*TRAIN_STEP)
             #iter_now = self.episode_number % (2*TRAIN_STEP)
-            iter_now = self.episode_number % (TRAIN_STEP)
-            return max(epsilon_begin*(1-iter_now/(TRAIN_STEP)),0)
+            if is_training%2 ==0:
+                iter_now = self.episode_number % (TRAIN_STEP)
+                return max(epsilon_begin*(1-iter_now/(TRAIN_STEP)),0)
+            else:
+                return 0
         else:
-            iter_now = self.episode_number % (2*TRAIN_STEP)
-            return max(epsilon_begin/2*(1-iter_now/(2*TRAIN_STEP)),0)
+            if is_training%2 ==1:
+                iter_now = self.episode_number % (TRAIN_STEP)
+                return max(epsilon_begin*(1-iter_now/(TRAIN_STEP)),0)
+            else:
+                return 0
             
        #return max(epsilon_begin*(1-iter_now/(2*TRAIN_STEP)),0)
     def registerInitialState(self, gameState): #defined in Pacman utils
@@ -255,12 +262,13 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
                 self.current_state = self.getStateMatrices(gameState)
 
                 # store transition 
-                transition = (self.ReverseStateMatrices(self.last_state), self.last_reward, self.last_action, self.ReverseStateMatrices(self.current_state), self.terminal)
-                self.replay_mem.append(transition)
-                if len(self.replay_mem) > memory_size:
-                    self.replay_mem.popleft()
-                
-                self.train()
+                if self.epsilon!=0: # is training agent. the opposite self.epsilon=0
+                    transition = (self.ReverseStateMatrices(self.last_state), self.last_reward, self.last_action, self.ReverseStateMatrices(self.current_state), self.terminal)
+                    self.replay_mem.append(transition)
+                    if len(self.replay_mem) > memory_size:
+                        self.replay_mem.popleft()
+                    
+                    self.train()
 
                 #self.observeTransition(self.lastState, self.lastAction, gameState, reward)
             # next
@@ -387,7 +395,7 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
 
         if(self.counter % 100 == 0):  #save global . only save global at red team?
             # save model
-            if self.isred==1:
+            if self.epsilon!=0:
                 if (self.index==0 or self.index==1):
                     torch.save(self.global_policy_net, 'pacman_policy_net_offense_global.pt')
                     torch.save(self.global_target_net, 'pacman_target_net_offense_global.pt')

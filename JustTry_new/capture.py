@@ -78,12 +78,7 @@ DUMP_FOOD_ON_DEATH = True # if we have the gameplay element that dumps dots on d
 SCARED_TIME = 40
 CRASH_PENALTY = 100 # the penalty for crashing (due to timeout or exceptions)
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-global_policy_net_offense =  torch.load('pacman_policy_net_offense.pt',map_location=device).to(device)
-global_target_net_offense =  torch.load('pacman_target_net_offense.pt',map_location=device).to(device)
-global_policy_net_defense =  torch.load('pacman_policy_net_defense.pt',map_location=device).to(device)
-global_target_net_defense =  torch.load('pacman_target_net_defense.pt',map_location=device).to(device)
-with open("/home/twubi/game_data/replay_mem_defense.pkl", "rb") as f:
-  global_replay_mem = pickle.load(f)
+
 # ***BEGIN REMOVED FOR CONTEST 2***
 # def noisyDistance(pos1, pos2):
 #   return int(util.manhattanDistance(pos1, pos2) + random.choice(SONAR_NOISE_VALUES))
@@ -959,7 +954,7 @@ def loadAgents(isRed, factory, textgraphics, cmdLineArgs):
   if not isRed:
     indexAddend = 1
   indices = [2*i + indexAddend for i in range(2)]
-  return createTeamFunc(indices[0], indices[1], isRed, global_policy_net = global_policy_net, global_target_net = global_target_net,global_replay_memory= global_replay_memory, **args)
+  return createTeamFunc(indices[0], indices[1], isRed, **args)
 
 def replayGame( layout, agents, actions, display, length, redTeamName, blueTeamName ):
     rules = CaptureRules()

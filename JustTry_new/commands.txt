@@ -31,3 +31,5 @@ nohup python capture2.py  -b pacmanDQN_alter_compete   -n 15000  -x 15000  -r pa
 1675574
 
 python -m debugpy --listen 0.0.0.0:5678 --wait-for-client capture2.py  -b pacmanDQN_alter_compete   -n 15000  -x 15000  -r pacmanDQN_alter_compete > output3.log &
+
+nohup python capture.py  -b pacmanDQN_alter_final_trained   -n 15000  -x 15000  -r pacmanDQN_alter_final > final.log &
