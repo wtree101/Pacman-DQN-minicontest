@@ -103,8 +103,8 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
             if tuned_from_network == True:
                 #self.episode_number = begin_step   #start from some where.
                 if (self.index==0 or self.index==1):
-                    self.policy_net = torch.load('pacman_policy_net_offense_global_511.pt').to(self.device)
-                    self.target_net = torch.load('pacman_target_net_offense_global_511.pt').to(self.device)
+                    self.policy_net = torch.load('pacman_policy_net_offense.pt').to(self.device)
+                    self.target_net = torch.load('pacman_target_net_offense.pt').to(self.device)
                     try:
                         with open("/home/twubi/game_data/replay_mem_final.pkl", "rb") as f:
                             self.replay_mem = pickle.load(f)
@@ -114,8 +114,8 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
                     except:
                         self.replay_mem = deque()
                 else:
-                    self.policy_net = torch.load('pacman_policy_net_defense_global_511.pt',map_location=self.device).to(self.device)
-                    self.target_net = torch.load('pacman_target_net_defense_global_511.pt',map_location=self.device).to(self.device)
+                    self.policy_net = torch.load('pacman_policy_net_defense.pt',map_location=self.device).to(self.device)
+                    self.target_net = torch.load('pacman_target_net_defense.pt',map_location=self.device).to(self.device)
                     try:
                         with open("/home/twubi/game_data/replay_mem_defense_final.pkl", "rb") as f:
                             self.replay_mem = pickle.load(f)
@@ -179,6 +179,8 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
     def get_epsilon(self):
 
         iter_now = self.episode_number % (TRAIN_STEP)
+        if iter_now >= TRAIN_STEP - 10: # testing phase
+            return 0
         return max(epsilon_begin*(1-iter_now/(TRAIN_STEP)),0.1)
        
             

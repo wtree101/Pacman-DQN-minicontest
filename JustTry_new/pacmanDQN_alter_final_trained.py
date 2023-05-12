@@ -382,7 +382,7 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
         
         #self.f.close()  #否则整个结束运行了才能看到，很危险。
         #only used for training
-        if((self.counter-10) % TRAIN_STEP == 0 and win_rate<0.5):
+        if((self.counter) % TRAIN_STEP == 0 and win_rate<0.5):
             # save model
             if (self.index==0 or self.index==1):
                 self.policy_net = torch.load('pacman_policy_net_offense.pt').to(self.device)
@@ -532,12 +532,13 @@ class PacmanDQN_defense(PacmanDQN,PacmanUtils_2,OffensiveReflexAgent):
                 self.current_state = self.getStateMatrices(gameState)
 
                 # store transition 
-                transition = (self.ReverseStateMatrices(self.last_state), self.last_reward, self.last_action, self.ReverseStateMatrices(self.current_state), self.terminal)
-                self.replay_mem.append(transition)
-                if len(self.replay_mem) > memory_size:
-                    self.replay_mem.popleft()
+                if(model_trained == False):
+                    transition = (self.ReverseStateMatrices(self.last_state), self.last_reward, self.last_action, self.ReverseStateMatrices(self.current_state), self.terminal)
+                    self.replay_mem.append(transition)
+                    if len(self.replay_mem) > memory_size:
+                        self.replay_mem.popleft()
                 
-                self.train()
+                    self.train()
 
                 #self.observeTransition(self.lastState, self.lastAction, gameState, reward)
             # next
