@@ -2608,3 +2608,843 @@ Episode no = 10000; won: True; Q(s,a) = 41.84171; reward = 80.50000000000001; an
 1Episode no = 11580; won: True; Q(s,a) = 47.581554; reward = 68.33999999999975; and epsilon = 0.1, win percentage = 1.0, loss = 0.11230433732271194, 2023-05-13 10:38:39
 1Episode no = 11590; won: True; Q(s,a) = 47.648; reward = 219.22000000000003; and epsilon = 0.1, win percentage = 1.0, loss = 0.7262564897537231, 2023-05-13 10:39:47
 1Episode no = 11600; won: True; Q(s,a) = 45.087597; reward = 303.0399999999999; and epsilon = 0.1, win percentage = 1.0, loss = 1.3200570344924927, 2023-05-13 10:40:56
+1Episode no = 11610; won: True; Q(s,a) = 44.67254; reward = 290.05999999999995; and epsilon = 0.1, win percentage = 1.0, loss = 0.3164970874786377, 2023-05-13 10:42:06
+1Episode no = 11620; won: True; Q(s,a) = 45.073997; reward = 266.7199999999999; and epsilon = 0.1, win percentage = 1.0, loss = 0.36726391315460205, 2023-05-13 10:43:12
+1Episode no = 11630; won: True; Q(s,a) = 43.76015; reward = 360.28; and epsilon = 0.1, win percentage = 1.0, loss = 0.28884774446487427, 2023-05-13 10:44:19
+1Episode no = 11640; won: True; Q(s,a) = 45.147083; reward = 345.4599999999999; and epsilon = 0.1, win percentage = 1.0, loss = 3.2493202686309814, 2023-05-13 10:45:28
+1Episode no = 11650; won: True; Q(s,a) = 44.44616; reward = 290.76; and epsilon = 0.1, win percentage = 0.9, loss = 0.452789843082428, 2023-05-13 10:46:39
+1Episode no = 11660; won: True; Q(s,a) = 43.909786; reward = 288.32; and epsilon = 0.1, win percentage = 1.0, loss = 0.4724959135055542, 2023-05-13 10:47:55
+1Episode no = 11670; won: True; Q(s,a) = 51.73824; reward = 296.8599999999999; and epsilon = 0.1, win percentage = 1.0, loss = 0.27112284302711487, 2023-05-13 10:49:07
+1Episode no = 11680; won: True; Q(s,a) = 46.014526; reward = 154.16000000000003; and epsilon = 0.1, win percentage = 1.0, loss = 0.18157684803009033, 2023-05-13 10:50:21
+1Episode no = 11690; won: True; Q(s,a) = 45.20498; reward = 300.5599999999999; and epsilon = 0.1, win percentage = 1.0, loss = 3.4431800842285156, 2023-05-13 10:51:33
+1Episode no = 11700; won: True; Q(s,a) = 55.28769; reward = 328.91999999999996; and epsilon = 0.1, win percentage = 1.0, loss = 0.15489375591278076, 2023-05-13 10:52:44
+1Episode no = 11710; won: True; Q(s,a) = 47.094166; reward = 338.78; and epsilon = 0.1, win percentage = 1.0, loss = 0.5710413455963135, 2023-05-13 10:53:56
+1Episode no = 11720; won: True; Q(s,a) = 44.850033; reward = 287.46000000000004; and epsilon = 0.1, win percentage = 0.9, loss = 3.4334347248077393, 2023-05-13 10:55:06
+1Episode no = 11730; won: True; Q(s,a) = 43.849964; reward = 293.26; and epsilon = 0.1, win percentage = 1.0, loss = 0.14167420566082, 2023-05-13 10:56:16
+1Episode no = 11740; won: True; Q(s,a) = 45.11369; reward = 303.23999999999995; and epsilon = 0.1, win percentage = 1.0, loss = 0.3647456169128418, 2023-05-13 10:57:28
+1Episode no = 11750; won: True; Q(s,a) = 43.883682; reward = 308.85999999999996; and epsilon = 0.1, win percentage = 1.0, loss = 0.256580114364624, 2023-05-13 10:58:43
+1Episode no = 11760; won: True; Q(s,a) = 43.86181; reward = 317.19999999999993; and epsilon = 0.1, win percentage = 1.0, loss = 3.3685214519500732, 2023-05-13 10:59:53
+1Episode no = 11770; won: True; Q(s,a) = 45.36992; reward = 306.0799999999999; and epsilon = 0.1, win percentage = 1.0, loss = 0.31817227602005005, 2023-05-13 11:01:03
+1Episode no = 11780; won: True; Q(s,a) = 44.80212; reward = 356.9; and epsilon = 0.1, win percentage = 1.0, loss = 3.2473416328430176, 2023-05-13 11:02:10
+1Episode no = 11790; won: True; Q(s,a) = 45.036743; reward = 305.98; and epsilon = 0.1, win percentage = 1.0, loss = 3.5126259326934814, 2023-05-13 11:03:23
+1Episode no = 11800; won: True; Q(s,a) = 44.06474; reward = 294.29999999999995; and epsilon = 0.1, win percentage = 1.0, loss = 0.2661844491958618, 2023-05-13 11:04:37
+1Episode no = 11810; won: True; Q(s,a) = 45.925007; reward = 309.69999999999993; and epsilon = 0.1, win percentage = 1.0, loss = 0.16499143838882446, 2023-05-13 11:05:48
+1Episode no = 11820; won: True; Q(s,a) = 44.465042; reward = 303.84000000000003; and epsilon = 0.1, win percentage = 1.0, loss = 0.18497660756111145, 2023-05-13 11:06:57
+1Episode no = 11830; won: True; Q(s,a) = 44.133743; reward = 351.29999999999995; and epsilon = 0.1, win percentage = 1.0, loss = 0.24348530173301697, 2023-05-13 11:08:06
+1Episode no = 11840; won: True; Q(s,a) = 44.298508; reward = 315.98; and epsilon = 0.1, win percentage = 1.0, loss = 0.5500676035881042, 2023-05-13 11:09:14
+1Episode no = 11850; won: True; Q(s,a) = 44.60136; reward = 307.9599999999999; and epsilon = 0.1, win percentage = 1.0, loss = 0.32031679153442383, 2023-05-13 11:10:29
+1Episode no = 11860; won: True; Q(s,a) = 45.604736; reward = 316.0999999999999; and epsilon = 0.1, win percentage = 1.0, loss = 0.2839607000350952, 2023-05-13 11:11:41
+1Episode no = 11870; won: True; Q(s,a) = 48.317726; reward = 326.76; and epsilon = 0.1, win percentage = 1.0, loss = 0.1694646030664444, 2023-05-13 11:12:48
+1Episode no = 11880; won: True; Q(s,a) = 46.06748; reward = 276.44000000000005; and epsilon = 0.1, win percentage = 1.0, loss = 1.5787146091461182, 2023-05-13 11:13:53
+1Episode no = 11890; won: True; Q(s,a) = 45.35674; reward = 305.15999999999997; and epsilon = 0.1, win percentage = 1.0, loss = 0.10911967605352402, 2023-05-13 11:14:58
+1Episode no = 11900; won: True; Q(s,a) = 44.577503; reward = 305.88; and epsilon = 0.1, win percentage = 1.0, loss = 0.15236137807369232, 2023-05-13 11:16:07
+1Episode no = 11910; won: True; Q(s,a) = 44.560402; reward = 293.79999999999995; and epsilon = 0.1, win percentage = 1.0, loss = 0.15397243201732635, 2023-05-13 11:17:19
+1Episode no = 11920; won: True; Q(s,a) = 44.46797; reward = 270.16; and epsilon = 0.1, win percentage = 1.0, loss = 0.41413578391075134, 2023-05-13 11:18:30
+1Episode no = 11930; won: True; Q(s,a) = 45.731678; reward = 300.17999999999995; and epsilon = 0.1, win percentage = 1.0, loss = 0.10720615088939667, 2023-05-13 11:19:44
+1Episode no = 11940; won: True; Q(s,a) = 43.417522; reward = 301.18; and epsilon = 0.1, win percentage = 1.0, loss = 3.1819396018981934, 2023-05-13 11:21:01
+1Episode no = 11950; won: True; Q(s,a) = 44.361378; reward = 315.20000000000005; and epsilon = 0.1, win percentage = 1.0, loss = 0.10911022126674652, 2023-05-13 11:22:15
+1Episode no = 11960; won: True; Q(s,a) = 49.225494; reward = 352.12; and epsilon = 0.1, win percentage = 1.0, loss = 0.16826283931732178, 2023-05-13 11:23:26
+1Episode no = 11970; won: True; Q(s,a) = 45.507633; reward = 350.2800000000001; and epsilon = 0.1, win percentage = 1.0, loss = 0.33541250228881836, 2023-05-13 11:24:37
+1Episode no = 11980; won: True; Q(s,a) = 45.251072; reward = 294.58; and epsilon = 0.1, win percentage = 1.0, loss = 0.08939898014068604, 2023-05-13 11:25:51
+1Episode no = 11990; won: True; Q(s,a) = 44.631878; reward = 329.16; and epsilon = 0, win percentage = 1.0, loss = 0.2860904335975647, 2023-05-13 11:27:03
+1Episode no = 12000; won: False; Q(s,a) = 41.368305; reward = -76.98000000000015; and epsilon = 0.4, win percentage = 0.9, loss = 0.40673011541366577, 2023-05-13 11:28:31
+Episode no = 10010; won: True; Q(s,a) = 43.233513; reward = 132.05999999999995; and epsilon = 0.0, win percentage = 1.0, 2023-05-13 07:34:25
+Episode no = 10020; won: True; Q(s,a) = 38.47385; reward = 52.3; and epsilon = 0.0, win percentage = 1.0, 2023-05-13 07:35:39
+Episode no = 10030; won: False; Q(s,a) = 55.60005; reward = 50.64000000000001; and epsilon = 0.0, win percentage = 0.9, 2023-05-13 07:36:47
+Episode no = 10040; won: True; Q(s,a) = 45.824116; reward = 190.94; and epsilon = 0.0, win percentage = 0.8, 2023-05-13 07:37:55
+Episode no = 10050; won: False; Q(s,a) = 50.70439; reward = 77.16; and epsilon = 0.0, win percentage = 0.9, 2023-05-13 07:39:02
+Episode no = 10060; won: True; Q(s,a) = 41.005207; reward = 97.22; and epsilon = 0.0, win percentage = 0.9, 2023-05-13 07:40:12
+Episode no = 10070; won: True; Q(s,a) = 42.63863; reward = 155.60000000000002; and epsilon = 0.0, win percentage = 1.0, 2023-05-13 07:41:18
+Episode no = 10080; won: True; Q(s,a) = 44.09867; reward = 86.02000000000001; and epsilon = 0.0, win percentage = 0.9, 2023-05-13 07:42:23
+Episode no = 10090; won: True; Q(s,a) = 43.885784; reward = 164.4; and epsilon = 0.0, win percentage = 1.0, 2023-05-13 07:43:34
+Episode no = 10100; won: True; Q(s,a) = 43.57146; reward = 98.79999999999995; and epsilon = 0.0, win percentage = 1.0, 2023-05-13 07:44:48
+Episode no = 10110; won: True; Q(s,a) = 41.12464; reward = 160.73999999999998; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 07:45:55
+Episode no = 10120; won: True; Q(s,a) = 43.45217; reward = 215.34000000000003; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 07:47:05
+Episode no = 10130; won: True; Q(s,a) = 38.35938; reward = 184.49999999999997; and epsilon = 0.0, win percentage = 0.8, 2023-05-13 07:48:13
+Episode no = 10140; won: True; Q(s,a) = 46.606583; reward = 107.12000000000006; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 07:49:26
+Episode no = 10150; won: True; Q(s,a) = 46.01813; reward = 147.07999999999998; and epsilon = 0.0, win percentage = 0.8, 2023-05-13 07:50:38
+Episode no = 10160; won: True; Q(s,a) = 41.77439; reward = 206.21999999999997; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 07:51:48
+Episode no = 10170; won: True; Q(s,a) = 71.198975; reward = 143.72000000000003; and epsilon = 0.0, win percentage = 0.4, 2023-05-13 07:52:57
+Episode no = 10180; won: False; Q(s,a) = 45.862675; reward = -48.55999999999994; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 07:54:05
+Episode no = 10190; won: False; Q(s,a) = 40.461407; reward = -16.83999999999998; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 07:55:16
+Episode no = 10200; won: True; Q(s,a) = 40.075; reward = 71.84; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 07:56:31
+Episode no = 10210; won: True; Q(s,a) = 38.31462; reward = 90.14; and epsilon = 0.0, win percentage = 0.4, 2023-05-13 07:57:46
+Episode no = 10220; won: False; Q(s,a) = 39.769745; reward = -25.859999999999978; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 07:58:54
+Episode no = 10230; won: True; Q(s,a) = 40.212868; reward = 82.96000000000005; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 08:00:02
+Episode no = 10240; won: False; Q(s,a) = 43.034897; reward = -36.680000000000064; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 08:01:12
+Episode no = 10250; won: True; Q(s,a) = 43.01213; reward = 151.72; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 08:02:18
+Episode no = 10260; won: False; Q(s,a) = 45.98195; reward = -105.94000000000001; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 08:03:29
+Episode no = 10270; won: True; Q(s,a) = 38.003273; reward = 133.46; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 08:04:40
+Episode no = 10280; won: False; Q(s,a) = 34.115147; reward = 23.79999999999999; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 08:05:46
+Episode no = 10290; won: True; Q(s,a) = 71.79786; reward = 200.17999999999998; and epsilon = 0.0, win percentage = 0.9, 2023-05-13 08:06:52
+Episode no = 10300; won: False; Q(s,a) = 35.540436; reward = -32.680000000000014; and epsilon = 0.0, win percentage = 0.4, 2023-05-13 08:08:03
+Episode no = 10310; won: False; Q(s,a) = 39.18916; reward = -68.36000000000007; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 08:09:16
+Episode no = 10320; won: True; Q(s,a) = 40.2205; reward = 164.73999999999998; and epsilon = 0.0, win percentage = 0.4, 2023-05-13 08:10:23
+Episode no = 10330; won: False; Q(s,a) = 44.033367; reward = -6.479999999999995; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 08:11:34
+Episode no = 10340; won: True; Q(s,a) = 51.029984; reward = 97.84; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 08:12:46
+Episode no = 10350; won: False; Q(s,a) = 68.64825; reward = -43.819999999999965; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 08:13:58
+Episode no = 10360; won: False; Q(s,a) = 42.284702; reward = -39.98; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 08:15:11
+Episode no = 10370; won: False; Q(s,a) = 40.282177; reward = 22.440000000000023; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 08:16:19
+Episode no = 10380; won: False; Q(s,a) = 59.185654; reward = -73.20000000000009; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 08:17:27
+Episode no = 10390; won: False; Q(s,a) = 42.010025; reward = -9.87999999999995; and epsilon = 0.0, win percentage = 0.4, 2023-05-13 08:18:36
+Episode no = 10400; won: True; Q(s,a) = 41.04823; reward = 168.1; and epsilon = 0.0, win percentage = 0.4, 2023-05-13 08:19:44
+Episode no = 10410; won: False; Q(s,a) = 42.650566; reward = -90.71999999999998; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 08:20:56
+Episode no = 10420; won: False; Q(s,a) = 41.624863; reward = -18.19999999999998; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 08:22:06
+Episode no = 10430; won: False; Q(s,a) = 45.773056; reward = -12.539999999999978; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 08:23:17
+Episode no = 10440; won: False; Q(s,a) = 40.724277; reward = 12.780000000000012; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 08:24:30
+Episode no = 10450; won: False; Q(s,a) = 44.280006; reward = 37.23999999999999; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 08:25:36
+Episode no = 10460; won: False; Q(s,a) = 46.862312; reward = -21.45999999999998; and epsilon = 0.0, win percentage = 0.4, 2023-05-13 08:26:46
+Episode no = 10470; won: True; Q(s,a) = 46.489567; reward = 153.24; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 08:27:56
+Episode no = 10480; won: True; Q(s,a) = 51.01402; reward = 125.53999999999999; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 08:29:04
+Episode no = 10490; won: False; Q(s,a) = 43.188557; reward = -56.880000000000024; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 08:30:13
+Episode no = 10500; won: False; Q(s,a) = 42.596214; reward = 27.580000000000027; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 08:31:21
+Episode no = 10510; won: False; Q(s,a) = 42.222397; reward = -71.72000000000011; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 08:32:31
+Episode no = 10520; won: False; Q(s,a) = 43.75176; reward = -7.259999999999968; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 08:33:39
+Episode no = 10530; won: True; Q(s,a) = 47.73691; reward = 170.22000000000003; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 08:34:52
+Episode no = 10540; won: False; Q(s,a) = 40.445602; reward = -43.53999999999998; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 08:36:01
+Episode no = 10550; won: False; Q(s,a) = 42.553345; reward = -57.839999999999925; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 08:37:08
+Episode no = 10560; won: True; Q(s,a) = 44.74791; reward = 176.29999999999995; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 08:38:14
+Episode no = 10570; won: False; Q(s,a) = 44.489956; reward = -16.479999999999915; and epsilon = 0.0, win percentage = 0.4, 2023-05-13 08:39:22
+Episode no = 10580; won: True; Q(s,a) = 51.750206; reward = 168.77999999999997; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 08:40:29
+Episode no = 10590; won: False; Q(s,a) = 41.51362; reward = -23.700000000000042; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 08:41:35
+Episode no = 10600; won: False; Q(s,a) = 42.97576; reward = 15.819999999999885; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 08:42:45
+Episode no = 10610; won: False; Q(s,a) = 39.539944; reward = -34.98000000000004; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 08:43:53
+Episode no = 10620; won: False; Q(s,a) = 40.18721; reward = -51.480000000000054; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 08:44:59
+Episode no = 10630; won: False; Q(s,a) = 43.798306; reward = -19.5; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 08:46:09
+Episode no = 10640; won: False; Q(s,a) = 43.020607; reward = -24.060000000000013; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 08:47:18
+Episode no = 10650; won: False; Q(s,a) = 44.732067; reward = -20.940000000000015; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 08:48:24
+Episode no = 10660; won: False; Q(s,a) = 41.706482; reward = -26.700000000000045; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 08:49:31
+Episode no = 10670; won: False; Q(s,a) = 41.225574; reward = -29.86000000000007; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 08:50:44
+Episode no = 10680; won: False; Q(s,a) = 43.486164; reward = -52.96; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 08:51:55
+Episode no = 10690; won: False; Q(s,a) = 44.269157; reward = -104.43999999999996; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 08:53:08
+Episode no = 10700; won: False; Q(s,a) = 38.517567; reward = -18.18000000000002; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 08:54:19
+Episode no = 10710; won: False; Q(s,a) = 40.746254; reward = -217.84000000000023; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 08:55:30
+Episode no = 10720; won: False; Q(s,a) = 42.590088; reward = 77.66000000000001; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 08:56:37
+Episode no = 10730; won: False; Q(s,a) = 39.228172; reward = 16.220000000000017; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 08:57:44
+Episode no = 10740; won: False; Q(s,a) = 44.04055; reward = -71.60000000000001; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 08:58:58
+Episode no = 10750; won: False; Q(s,a) = 38.68485; reward = 61.399999999999935; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 09:00:14
+Episode no = 10760; won: False; Q(s,a) = 39.597546; reward = -125.60000000000007; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 09:01:27
+Episode no = 10770; won: False; Q(s,a) = 101.71472; reward = 37.82000000000005; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 09:02:38
+Episode no = 10780; won: False; Q(s,a) = 61.552666; reward = 26.139999999999983; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 09:03:50
+Episode no = 10790; won: False; Q(s,a) = 39.664154; reward = 42.27999999999999; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 09:05:01
+Episode no = 10800; won: False; Q(s,a) = 43.116493; reward = 27.92; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 09:06:15
+Episode no = 10810; won: False; Q(s,a) = 45.790398; reward = 89.76; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 09:07:31
+Episode no = 10820; won: False; Q(s,a) = 41.093; reward = 85.29999999999998; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 09:08:38
+Episode no = 10830; won: False; Q(s,a) = 40.815567; reward = 37.18000000000003; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 09:09:49
+Episode no = 10840; won: False; Q(s,a) = 40.43481; reward = 82.47999999999998; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 09:11:01
+Episode no = 10850; won: False; Q(s,a) = 41.939583; reward = -146.22000000000014; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 09:12:09
+Episode no = 10860; won: False; Q(s,a) = 41.980873; reward = -18.31999999999998; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 09:13:17
+Episode no = 10870; won: False; Q(s,a) = 43.0197; reward = 20.099999999999987; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 09:14:25
+Episode no = 10880; won: False; Q(s,a) = 42.78871; reward = 19.73999999999993; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 09:15:42
+Episode no = 10890; won: False; Q(s,a) = 42.685436; reward = -49.02000000000001; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 09:16:53
+Episode no = 10900; won: False; Q(s,a) = 42.33624; reward = -104.36000000000007; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 09:18:00
+Episode no = 10910; won: False; Q(s,a) = 43.907608; reward = 14.299999999999965; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 09:19:07
+Episode no = 10920; won: False; Q(s,a) = 38.31966; reward = -33.52000000000003; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 09:20:12
+Episode no = 10930; won: False; Q(s,a) = 45.40369; reward = 41.60000000000001; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 09:21:19
+Episode no = 10940; won: False; Q(s,a) = 44.405266; reward = -26.719999999999985; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 09:22:27
+Episode no = 10950; won: False; Q(s,a) = 42.988316; reward = -144.44000000000008; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 09:23:38
+Episode no = 10960; won: True; Q(s,a) = 49.65991; reward = 139.30000000000004; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 09:24:46
+Episode no = 10970; won: False; Q(s,a) = 45.49558; reward = -38.919999999999966; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 09:25:54
+Episode no = 10980; won: False; Q(s,a) = 44.32909; reward = 44.60000000000001; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 09:27:05
+Episode no = 10990; won: False; Q(s,a) = 44.317055; reward = -38.55999999999999; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 09:28:17
+Episode no = 11000; won: False; Q(s,a) = 43.78111; reward = 94.22000000000001; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 09:30:18
+Episode no = 11010; won: False; Q(s,a) = 44.49354; reward = 33.07999999999999; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 09:31:25
+Episode no = 11020; won: False; Q(s,a) = 41.75689; reward = 13.639999999999947; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 09:32:40
+Episode no = 11030; won: False; Q(s,a) = 47.424583; reward = -28.79999999999995; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 09:33:52
+Episode no = 11040; won: False; Q(s,a) = 40.436707; reward = -141.35999999999981; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 09:35:07
+Episode no = 11050; won: False; Q(s,a) = 42.75511; reward = -19.499999999999996; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 09:36:18
+Episode no = 11060; won: False; Q(s,a) = 43.480797; reward = -114.39999999999998; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 09:37:27
+Episode no = 11070; won: False; Q(s,a) = 43.04808; reward = -55.11999999999983; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 09:38:39
+Episode no = 11080; won: False; Q(s,a) = 45.00263; reward = 48.22000000000003; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 09:39:47
+Episode no = 11090; won: False; Q(s,a) = 43.3588; reward = -11.73999999999996; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 09:40:56
+Episode no = 11100; won: False; Q(s,a) = 42.461853; reward = -142.5399999999999; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 09:42:05
+Episode no = 11110; won: False; Q(s,a) = 44.223446; reward = -76.67999999999991; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 09:43:23
+Episode no = 11120; won: False; Q(s,a) = 41.980873; reward = 9.679999999999984; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 09:44:31
+Episode no = 11130; won: False; Q(s,a) = 42.995544; reward = -36.09999999999996; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 09:45:42
+Episode no = 11140; won: False; Q(s,a) = 38.922012; reward = 24.84000000000004; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 09:46:53
+Episode no = 11150; won: False; Q(s,a) = 43.21516; reward = -178.14000000000004; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 09:48:03
+Episode no = 11160; won: False; Q(s,a) = 42.846386; reward = -103.60000000000005; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 09:49:14
+Episode no = 11170; won: False; Q(s,a) = 44.25897; reward = 32.660000000000046; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 09:50:24
+Episode no = 11180; won: False; Q(s,a) = 42.467346; reward = -49.540000000000006; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 09:51:38
+Episode no = 11190; won: False; Q(s,a) = 44.999325; reward = -52.67999999999991; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 09:52:51
+Episode no = 11200; won: False; Q(s,a) = 42.742725; reward = -33.90000000000003; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 09:54:05
+Episode no = 11210; won: False; Q(s,a) = 42.718628; reward = -102.32000000000009; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 09:55:15
+Episode no = 11220; won: False; Q(s,a) = 44.88416; reward = -114.67999999999998; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 09:56:28
+Episode no = 11230; won: False; Q(s,a) = 43.64421; reward = -131.3400000000001; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 09:57:43
+Episode no = 11240; won: False; Q(s,a) = 40.318356; reward = -100.13999999999999; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 09:58:51
+Episode no = 11250; won: False; Q(s,a) = 41.112816; reward = -183.76000000000045; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:00:04
+Episode no = 11260; won: False; Q(s,a) = 41.617283; reward = 34.86000000000001; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:01:15
+Episode no = 11270; won: False; Q(s,a) = 44.800644; reward = -131.16000000000014; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:02:26
+Episode no = 11280; won: False; Q(s,a) = 44.174892; reward = 12.099999999999987; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:03:34
+Episode no = 11290; won: False; Q(s,a) = 44.17343; reward = -111.44; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:04:42
+Episode no = 11300; won: False; Q(s,a) = 42.99388; reward = 21.360000000000085; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 10:05:54
+Episode no = 11310; won: False; Q(s,a) = 43.97658; reward = -78.44000000000013; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:07:03
+Episode no = 11320; won: False; Q(s,a) = 44.54933; reward = 75.63999999999999; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:08:18
+Episode no = 11330; won: False; Q(s,a) = 45.840088; reward = 75.69999999999997; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:09:27
+Episode no = 11340; won: False; Q(s,a) = 42.75466; reward = -145.84000000000012; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:10:38
+Episode no = 11350; won: False; Q(s,a) = 42.69413; reward = -43.95999999999995; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:11:48
+Episode no = 11360; won: False; Q(s,a) = 40.663994; reward = -44.780000000000065; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:13:02
+Episode no = 11370; won: False; Q(s,a) = 46.338943; reward = -43.13999999999994; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 10:14:14
+Episode no = 11380; won: False; Q(s,a) = 43.23386; reward = -172.01999999999984; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:15:23
+Episode no = 11390; won: False; Q(s,a) = 42.510994; reward = -130.06; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:16:35
+Episode no = 11400; won: False; Q(s,a) = 46.919895; reward = -146.5000000000002; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:17:52
+Episode no = 11410; won: False; Q(s,a) = 55.034264; reward = -38.51999999999997; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:19:06
+Episode no = 11420; won: False; Q(s,a) = 45.054905; reward = -95.30000000000014; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:20:14
+Episode no = 11430; won: False; Q(s,a) = 42.67675; reward = 11.360000000000047; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:21:21
+Episode no = 11440; won: False; Q(s,a) = 42.71713; reward = -95.0600000000001; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:22:29
+Episode no = 11450; won: False; Q(s,a) = 43.735527; reward = -70.11999999999998; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:23:36
+Episode no = 11460; won: False; Q(s,a) = 43.309948; reward = -104.60000000000012; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:24:45
+Episode no = 11470; won: False; Q(s,a) = 39.958782; reward = -47.940000000000055; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:25:52
+Episode no = 11480; won: False; Q(s,a) = 45.248226; reward = -52.019999999999946; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:27:02
+Episode no = 11490; won: False; Q(s,a) = 43.36098; reward = -70.82; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:28:07
+Episode no = 11500; won: False; Q(s,a) = 46.03239; reward = -97.02000000000001; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:29:17
+Episode no = 11510; won: False; Q(s,a) = 41.195625; reward = -43.84000000000005; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:30:31
+Episode no = 11520; won: False; Q(s,a) = 43.463627; reward = -135.98000000000008; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:31:41
+Episode no = 11530; won: False; Q(s,a) = 37.48732; reward = -18.060000000000013; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:32:49
+Episode no = 11540; won: False; Q(s,a) = 46.62095; reward = -146.24; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:34:00
+Episode no = 11550; won: False; Q(s,a) = 61.215935; reward = 27.86000000000004; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:35:12
+Episode no = 11560; won: False; Q(s,a) = 42.511284; reward = -141.00000000000009; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:36:22
+Episode no = 11570; won: False; Q(s,a) = 45.373062; reward = -44.079999999999984; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:37:29
+Episode no = 11580; won: False; Q(s,a) = 40.956196; reward = -105.83999999999989; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:38:39
+Episode no = 11590; won: False; Q(s,a) = 44.835712; reward = -112.31999999999994; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:39:47
+Episode no = 11600; won: False; Q(s,a) = 42.691124; reward = -103.37999999999994; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:40:56
+Episode no = 11610; won: False; Q(s,a) = 41.187458; reward = -19.200000000000074; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:42:06
+Episode no = 11620; won: False; Q(s,a) = 41.712082; reward = -135.63999999999987; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:43:12
+Episode no = 11630; won: False; Q(s,a) = 44.32041; reward = -182.7600000000002; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:44:19
+Episode no = 11640; won: False; Q(s,a) = 43.16878; reward = -55.420000000000144; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:45:28
+Episode no = 11650; won: False; Q(s,a) = 42.588665; reward = 10.740000000000014; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 10:46:39
+Episode no = 11660; won: False; Q(s,a) = 43.708427; reward = -25.659999999999954; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:47:55
+Episode no = 11670; won: False; Q(s,a) = 43.620537; reward = -116.44; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:49:07
+Episode no = 11680; won: False; Q(s,a) = 44.102394; reward = -118.18; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:50:21
+Episode no = 11690; won: False; Q(s,a) = 46.730537; reward = -34.56; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:51:33
+Episode no = 11700; won: False; Q(s,a) = 45.267025; reward = 15.12000000000004; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:52:45
+Episode no = 11710; won: False; Q(s,a) = 41.794544; reward = -12.500000000000007; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:53:56
+Episode no = 11720; won: False; Q(s,a) = 55.929626; reward = -26.90000000000007; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 10:55:06
+Episode no = 11730; won: False; Q(s,a) = 40.14081; reward = -24.460000000000004; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:56:16
+Episode no = 11740; won: False; Q(s,a) = 44.63594; reward = 31.799999999999994; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:57:28
+Episode no = 11750; won: False; Q(s,a) = 44.048485; reward = 25.55999999999992; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:58:43
+Episode no = 11760; won: False; Q(s,a) = 47.460453; reward = -193.4; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 10:59:53
+Episode no = 11770; won: False; Q(s,a) = 43.919525; reward = -39.82000000000001; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 11:01:03
+Episode no = 11780; won: False; Q(s,a) = 44.30099; reward = -128.46000000000004; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 11:02:10
+Episode no = 11790; won: False; Q(s,a) = 42.347584; reward = -127.75999999999998; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 11:03:23
+Episode no = 11800; won: False; Q(s,a) = 43.346165; reward = -63.23999999999997; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 11:04:37
+Episode no = 11810; won: False; Q(s,a) = 45.81609; reward = -65.08000000000014; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 11:05:48
+Episode no = 11820; won: False; Q(s,a) = 42.729767; reward = -111.88000000000011; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 11:06:57
+Episode no = 11830; won: False; Q(s,a) = 43.497295; reward = -60.30000000000006; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 11:08:06
+Episode no = 11840; won: False; Q(s,a) = 42.848083; reward = -144.26; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 11:09:14
+Episode no = 11850; won: False; Q(s,a) = 43.997852; reward = -120.20000000000002; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 11:10:29
+Episode no = 11860; won: False; Q(s,a) = 46.502163; reward = -110.13999999999999; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 11:11:41
+Episode no = 11870; won: False; Q(s,a) = 42.701164; reward = -194.2400000000001; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 11:12:48
+Episode no = 11880; won: False; Q(s,a) = 41.572727; reward = -127.52000000000024; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 11:13:53
+Episode no = 11890; won: False; Q(s,a) = 43.758244; reward = -55.98; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 11:14:58
+Episode no = 11900; won: False; Q(s,a) = 41.25847; reward = -34.88000000000001; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 11:16:07
+Episode no = 11910; won: False; Q(s,a) = 43.32313; reward = -109.54; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 11:17:19
+Episode no = 11920; won: False; Q(s,a) = 45.787373; reward = -176.4800000000004; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 11:18:30
+Episode no = 11930; won: False; Q(s,a) = 48.30096; reward = -58.380000000000045; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 11:19:44
+Episode no = 11940; won: False; Q(s,a) = 44.254917; reward = -51.40000000000019; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 11:21:01
+Episode no = 11950; won: False; Q(s,a) = 62.27082; reward = -103.16000000000003; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 11:22:15
+Episode no = 11960; won: False; Q(s,a) = 43.721943; reward = -189.37999999999994; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 11:23:26
+Episode no = 11970; won: False; Q(s,a) = 43.61705; reward = -128.5400000000002; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 11:24:37
+Episode no = 11980; won: False; Q(s,a) = 41.294643; reward = 15.739999999999991; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 11:25:51
+Episode no = 11990; won: False; Q(s,a) = 42.369637; reward = -196.32000000000016; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 11:27:03
+Episode no = 12000; won: True; Q(s,a) = 65.589485; reward = 91.18; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 11:28:48
+1Episode no = 12010; won: False; Q(s,a) = 48.01784; reward = -159.7600000000002; and epsilon = 0.398, win percentage = 0.0, loss = 0.32832005620002747, 2023-05-13 11:29:50
+1Episode no = 12020; won: False; Q(s,a) = 49.695377; reward = -24.56000000000003; and epsilon = 0.396, win percentage = 0.0, loss = 0.530927836894989, 2023-05-13 11:30:57
+1Episode no = 12030; won: False; Q(s,a) = 53.558514; reward = -78.42000000000009; and epsilon = 0.394, win percentage = 0.0, loss = 0.17397180199623108, 2023-05-13 11:32:01
+1Episode no = 12040; won: False; Q(s,a) = 47.285675; reward = -20.42; and epsilon = 0.392, win percentage = 0.0, loss = 0.514584481716156, 2023-05-13 11:33:03
+1Episode no = 12050; won: True; Q(s,a) = 35.234974; reward = 88.84000000000002; and epsilon = 0.39, win percentage = 0.1, loss = 0.6440533399581909, 2023-05-13 11:34:05
+1Episode no = 12060; won: True; Q(s,a) = 46.438103; reward = 162.53999999999996; and epsilon = 0.388, win percentage = 0.3, loss = 0.6557681560516357, 2023-05-13 11:35:09
+1Episode no = 12070; won: False; Q(s,a) = 49.08126; reward = 14.580000000000034; and epsilon = 0.386, win percentage = 0.1, loss = 0.7085977792739868, 2023-05-13 11:36:16
+1Episode no = 12080; won: False; Q(s,a) = 28.466684; reward = -105.54000000000028; and epsilon = 0.384, win percentage = 0.1, loss = 0.6550909876823425, 2023-05-13 11:37:16
+1Episode no = 12090; won: False; Q(s,a) = 45.586403; reward = -127.73999999999998; and epsilon = 0.382, win percentage = 0.0, loss = 0.8153669834136963, 2023-05-13 11:38:15
+1Episode no = 12100; won: False; Q(s,a) = 44.19656; reward = -163.42000000000007; and epsilon = 0.38, win percentage = 0.0, loss = 1.186531901359558, 2023-05-13 11:39:17
+1Episode no = 12110; won: False; Q(s,a) = 45.35852; reward = 20.480000000000004; and epsilon = 0.378, win percentage = 0.1, loss = 0.835606038570404, 2023-05-13 11:40:22
+1Episode no = 12120; won: False; Q(s,a) = 43.779686; reward = -140.74000000000007; and epsilon = 0.376, win percentage = 0.1, loss = 0.5042482614517212, 2023-05-13 11:41:23
+1Episode no = 12130; won: False; Q(s,a) = 43.900204; reward = -95.77999999999992; and epsilon = 0.37400000000000005, win percentage = 0.0, loss = 0.6884511709213257, 2023-05-13 11:42:24
+1Episode no = 12140; won: False; Q(s,a) = 42.727787; reward = -78.32; and epsilon = 0.372, win percentage = 0.0, loss = 0.7304493188858032, 2023-05-13 11:43:31
+1Episode no = 12150; won: False; Q(s,a) = 44.65995; reward = 11.739999999999982; and epsilon = 0.37000000000000005, win percentage = 0.0, loss = 0.8177321553230286, 2023-05-13 11:44:34
+1Episode no = 12160; won: False; Q(s,a) = 44.867092; reward = -121.88000000000001; and epsilon = 0.36800000000000005, win percentage = 0.0, loss = 2.362323522567749, 2023-05-13 11:45:36
+1Episode no = 12170; won: False; Q(s,a) = 45.160522; reward = -82.51999999999998; and epsilon = 0.36600000000000005, win percentage = 0.2, loss = 0.5721603631973267, 2023-05-13 11:46:36
+1Episode no = 12180; won: False; Q(s,a) = 44.657856; reward = -38.97999999999999; and epsilon = 0.36400000000000005, win percentage = 0.0, loss = 0.6850422620773315, 2023-05-13 11:47:38
+1Episode no = 12190; won: False; Q(s,a) = 47.01223; reward = -41.219999999999985; and epsilon = 0.36200000000000004, win percentage = 0.0, loss = 0.7948811650276184, 2023-05-13 11:48:38
+1Episode no = 12200; won: False; Q(s,a) = 42.00745; reward = -32.13999999999995; and epsilon = 0.36000000000000004, win percentage = 0.2, loss = 1.0344730615615845, 2023-05-13 11:49:42
+1Episode no = 12210; won: False; Q(s,a) = 33.15674; reward = -110.12000000000012; and epsilon = 0.35800000000000004, win percentage = 0.1, loss = 1.202619194984436, 2023-05-13 11:50:48
+1Episode no = 12220; won: False; Q(s,a) = 39.946354; reward = -140.01999999999995; and epsilon = 0.35600000000000004, win percentage = 0.0, loss = 1.4915945529937744, 2023-05-13 11:51:54
+1Episode no = 12230; won: False; Q(s,a) = 42.597416; reward = -109.72000000000013; and epsilon = 0.35400000000000004, win percentage = 0.2, loss = 3.5085580348968506, 2023-05-13 11:52:58
+1Episode no = 12240; won: False; Q(s,a) = 46.26507; reward = 63.84; and epsilon = 0.35200000000000004, win percentage = 0.2, loss = 0.858722448348999, 2023-05-13 11:53:59
+1Episode no = 12250; won: False; Q(s,a) = 46.6164; reward = 18.759999999999955; and epsilon = 0.35000000000000003, win percentage = 0.0, loss = 1.1482657194137573, 2023-05-13 11:55:01
+1Episode no = 12260; won: False; Q(s,a) = 42.580853; reward = -10.660000000000014; and epsilon = 0.34800000000000003, win percentage = 0.1, loss = 0.9776169657707214, 2023-05-13 11:56:06
+1Episode no = 12270; won: False; Q(s,a) = 44.41108; reward = 7.4000000000000234; and epsilon = 0.34600000000000003, win percentage = 0.0, loss = 1.1988589763641357, 2023-05-13 11:57:10
+1Episode no = 12280; won: False; Q(s,a) = 45.07259; reward = -20.97999999999996; and epsilon = 0.34400000000000003, win percentage = 0.2, loss = 0.8890336751937866, 2023-05-13 11:58:08
+1Episode no = 12290; won: False; Q(s,a) = 44.298878; reward = -62.02000000000001; and epsilon = 0.342, win percentage = 0.4, loss = 1.2488198280334473, 2023-05-13 11:59:07
+1Episode no = 12300; won: False; Q(s,a) = 46.106983; reward = 53.24000000000002; and epsilon = 0.34, win percentage = 0.1, loss = 0.6605592966079712, 2023-05-13 12:00:07
+1Episode no = 12310; won: True; Q(s,a) = 43.991665; reward = 195.36; and epsilon = 0.338, win percentage = 0.2, loss = 0.7087453603744507, 2023-05-13 12:01:13
+1Episode no = 12320; won: False; Q(s,a) = 48.353516; reward = 15.139999999999986; and epsilon = 0.336, win percentage = 0.3, loss = 1.140993595123291, 2023-05-13 12:02:16
+1Episode no = 12330; won: False; Q(s,a) = 44.340664; reward = 47.580000000000005; and epsilon = 0.334, win percentage = 0.3, loss = 0.7470790147781372, 2023-05-13 12:03:16
+1Episode no = 12340; won: False; Q(s,a) = 51.342785; reward = 41.36000000000001; and epsilon = 0.332, win percentage = 0.3, loss = 0.6056784391403198, 2023-05-13 12:04:20
+1Episode no = 12350; won: False; Q(s,a) = 44.340427; reward = 30.900000000000013; and epsilon = 0.33, win percentage = 0.2, loss = 0.6382240056991577, 2023-05-13 12:05:22
+1Episode no = 12360; won: False; Q(s,a) = 47.032707; reward = 43.860000000000014; and epsilon = 0.32800000000000007, win percentage = 0.2, loss = 0.8787880539894104, 2023-05-13 12:06:25
+1Episode no = 12370; won: False; Q(s,a) = 44.69302; reward = 71.74000000000001; and epsilon = 0.326, win percentage = 0.3, loss = 0.4915441572666168, 2023-05-13 12:07:31
+1Episode no = 12380; won: False; Q(s,a) = 36.17291; reward = -158.99999999999991; and epsilon = 0.32400000000000007, win percentage = 0.2, loss = 0.8344488143920898, 2023-05-13 12:08:30
+1Episode no = 12390; won: False; Q(s,a) = 46.025723; reward = 83.76; and epsilon = 0.322, win percentage = 0.3, loss = 0.7798168659210205, 2023-05-13 12:09:29
+1Episode no = 12400; won: False; Q(s,a) = 45.650368; reward = 25.740000000000013; and epsilon = 0.32000000000000006, win percentage = 0.3, loss = 1.0936214923858643, 2023-05-13 12:10:33
+1Episode no = 12410; won: False; Q(s,a) = 57.046337; reward = 73.98; and epsilon = 0.31800000000000006, win percentage = 0.3, loss = 1.2948943376541138, 2023-05-13 12:11:33
+1Episode no = 12420; won: False; Q(s,a) = 45.472397; reward = 90.54000000000002; and epsilon = 0.31600000000000006, win percentage = 0.3, loss = 1.1025104522705078, 2023-05-13 12:12:36
+1Episode no = 12430; won: True; Q(s,a) = 44.328323; reward = 234.45999999999998; and epsilon = 0.31400000000000006, win percentage = 0.3, loss = 0.5721863508224487, 2023-05-13 12:13:37
+1Episode no = 12440; won: False; Q(s,a) = 44.66031; reward = 1.0399999999999707; and epsilon = 0.31200000000000006, win percentage = 0.3, loss = 0.8036348819732666, 2023-05-13 12:14:40
+1Episode no = 12450; won: False; Q(s,a) = 44.743595; reward = -22.720000000000017; and epsilon = 0.31000000000000005, win percentage = 0.3, loss = 0.7401542663574219, 2023-05-13 12:15:40
+1Episode no = 12460; won: False; Q(s,a) = 46.815403; reward = 24.320000000000018; and epsilon = 0.30800000000000005, win percentage = 0.3, loss = 0.5986037254333496, 2023-05-13 12:16:40
+1Episode no = 12470; won: True; Q(s,a) = 46.191902; reward = 185.28000000000006; and epsilon = 0.30600000000000005, win percentage = 0.4, loss = 0.6346135139465332, 2023-05-13 12:17:43
+1Episode no = 12480; won: True; Q(s,a) = 44.603962; reward = 169.02; and epsilon = 0.30400000000000005, win percentage = 0.4, loss = 0.5231690406799316, 2023-05-13 12:18:45
+1Episode no = 12490; won: False; Q(s,a) = 45.317223; reward = 34.96000000000001; and epsilon = 0.30200000000000005, win percentage = 0.5, loss = 0.313326358795166, 2023-05-13 12:19:50
+1Episode no = 12500; won: True; Q(s,a) = 46.160603; reward = 214.6599999999999; and epsilon = 0.30000000000000004, win percentage = 0.4, loss = 0.49686741828918457, 2023-05-13 12:20:50
+1Episode no = 12510; won: True; Q(s,a) = 45.68942; reward = 216.87999999999994; and epsilon = 0.298, win percentage = 0.6, loss = 0.7543880939483643, 2023-05-13 12:21:52
+1Episode no = 12520; won: False; Q(s,a) = 46.00057; reward = -83.12000000000002; and epsilon = 0.296, win percentage = 0.4, loss = 0.6262447834014893, 2023-05-13 12:22:59
+1Episode no = 12530; won: True; Q(s,a) = 45.89875; reward = 222.79999999999995; and epsilon = 0.294, win percentage = 0.4, loss = 0.884313702583313, 2023-05-13 12:24:04
+1Episode no = 12540; won: True; Q(s,a) = 43.881706; reward = 242.71999999999997; and epsilon = 0.292, win percentage = 0.3, loss = 1.3409814834594727, 2023-05-13 12:25:06
+1Episode no = 12550; won: False; Q(s,a) = 47.756294; reward = 41.33999999999996; and epsilon = 0.29, win percentage = 0.4, loss = 0.36870312690734863, 2023-05-13 12:26:10
+1Episode no = 12560; won: False; Q(s,a) = 44.857735; reward = 84.16; and epsilon = 0.288, win percentage = 0.5, loss = 1.0141915082931519, 2023-05-13 12:27:10
+1Episode no = 12570; won: False; Q(s,a) = 44.47732; reward = 81.10000000000002; and epsilon = 0.28600000000000003, win percentage = 0.3, loss = 0.7778031826019287, 2023-05-13 12:28:09
+1Episode no = 12580; won: False; Q(s,a) = 44.472412; reward = 46.86000000000001; and epsilon = 0.284, win percentage = 0.3, loss = 0.38571107387542725, 2023-05-13 12:29:17
+1Episode no = 12590; won: False; Q(s,a) = 44.77689; reward = 67.02000000000005; and epsilon = 0.28200000000000003, win percentage = 0.5, loss = 0.6028988361358643, 2023-05-13 12:30:20
+1Episode no = 12600; won: True; Q(s,a) = 44.597313; reward = 188.76000000000005; and epsilon = 0.27999999999999997, win percentage = 0.5, loss = 3.468251943588257, 2023-05-13 12:31:24
+1Episode no = 12610; won: False; Q(s,a) = 46.289295; reward = 40.719999999999985; and epsilon = 0.278, win percentage = 0.5, loss = 0.930249810218811, 2023-05-13 12:32:25
+1Episode no = 12620; won: True; Q(s,a) = 48.422348; reward = 194.61999999999998; and epsilon = 0.27599999999999997, win percentage = 0.6, loss = 0.5557361841201782, 2023-05-13 12:33:32
+1Episode no = 12630; won: True; Q(s,a) = 44.623226; reward = 150.10000000000002; and epsilon = 0.274, win percentage = 0.4, loss = 0.2620756924152374, 2023-05-13 12:34:36
+1Episode no = 12640; won: True; Q(s,a) = 44.893616; reward = 249.52000000000004; and epsilon = 0.27199999999999996, win percentage = 0.7, loss = 0.3917449712753296, 2023-05-13 12:35:38
+1Episode no = 12650; won: False; Q(s,a) = 44.570072; reward = 29.57999999999999; and epsilon = 0.27, win percentage = 0.6, loss = 0.23092591762542725, 2023-05-13 12:36:38
+1Episode no = 12660; won: True; Q(s,a) = 44.90564; reward = 232.11999999999998; and epsilon = 0.26799999999999996, win percentage = 0.6, loss = 0.7207956314086914, 2023-05-13 12:37:37
+1Episode no = 12670; won: True; Q(s,a) = 44.72972; reward = 233.82; and epsilon = 0.266, win percentage = 0.7, loss = 0.27738094329833984, 2023-05-13 12:38:41
+1Episode no = 12680; won: False; Q(s,a) = 46.69024; reward = -33.29999999999998; and epsilon = 0.26399999999999996, win percentage = 0.3, loss = 0.34463149309158325, 2023-05-13 12:39:41
+1Episode no = 12690; won: True; Q(s,a) = 43.746346; reward = 219.22; and epsilon = 0.262, win percentage = 0.4, loss = 0.40024691820144653, 2023-05-13 12:40:42
+1Episode no = 12700; won: False; Q(s,a) = 45.149727; reward = 25.340000000000025; and epsilon = 0.26, win percentage = 0.5, loss = 0.5714433193206787, 2023-05-13 12:41:44
+1Episode no = 12710; won: True; Q(s,a) = 43.70586; reward = 192.44; and epsilon = 0.258, win percentage = 0.6, loss = 0.6066181063652039, 2023-05-13 12:42:49
+1Episode no = 12720; won: True; Q(s,a) = 47.09442; reward = 224.1; and epsilon = 0.256, win percentage = 0.7, loss = 0.7566105723381042, 2023-05-13 12:43:53
+1Episode no = 12730; won: True; Q(s,a) = 45.994587; reward = 193.12; and epsilon = 0.254, win percentage = 0.8, loss = 0.5887118577957153, 2023-05-13 12:44:58
+1Episode no = 12740; won: True; Q(s,a) = 44.06635; reward = 222.63999999999993; and epsilon = 0.252, win percentage = 0.6, loss = 0.22592423856258392, 2023-05-13 12:46:01
+1Episode no = 12750; won: True; Q(s,a) = 45.014183; reward = 181.78000000000003; and epsilon = 0.25, win percentage = 0.6, loss = 0.3076951503753662, 2023-05-13 12:47:01
+1Episode no = 12760; won: True; Q(s,a) = 46.091484; reward = 233.09999999999997; and epsilon = 0.248, win percentage = 0.9, loss = 0.3509148955345154, 2023-05-13 12:48:01
+1Episode no = 12770; won: True; Q(s,a) = 44.31743; reward = 228.71999999999994; and epsilon = 0.246, win percentage = 0.8, loss = 0.28396520018577576, 2023-05-13 12:49:02
+1Episode no = 12780; won: False; Q(s,a) = 46.43355; reward = 69.14000000000004; and epsilon = 0.244, win percentage = 0.8, loss = 0.30398795008659363, 2023-05-13 12:50:06
+1Episode no = 12790; won: True; Q(s,a) = 44.618412; reward = 199.71999999999997; and epsilon = 0.242, win percentage = 0.7, loss = 0.7363047003746033, 2023-05-13 12:51:09
+1Episode no = 12800; won: True; Q(s,a) = 49.40106; reward = 249.39999999999998; and epsilon = 0.24, win percentage = 0.8, loss = 2.302384376525879, 2023-05-13 12:52:15
+1Episode no = 12810; won: False; Q(s,a) = 48.051357; reward = 82.30000000000001; and epsilon = 0.238, win percentage = 0.5, loss = 0.3610316812992096, 2023-05-13 12:53:22
+1Episode no = 12820; won: False; Q(s,a) = 43.769962; reward = 88.88; and epsilon = 0.23600000000000004, win percentage = 0.5, loss = 0.35896602272987366, 2023-05-13 12:54:25
+1Episode no = 12830; won: False; Q(s,a) = 44.476402; reward = 28.439999999999994; and epsilon = 0.23399999999999999, win percentage = 0.4, loss = 0.24384263157844543, 2023-05-13 12:55:31
+1Episode no = 12840; won: True; Q(s,a) = 45.444786; reward = 255.25999999999996; and epsilon = 0.23200000000000004, win percentage = 0.7, loss = 0.41798701882362366, 2023-05-13 12:56:36
+1Episode no = 12850; won: False; Q(s,a) = 45.74798; reward = 70.35999999999999; and epsilon = 0.22999999999999998, win percentage = 0.8, loss = 0.6158004403114319, 2023-05-13 12:57:42
+1Episode no = 12860; won: True; Q(s,a) = 45.13512; reward = 221.77999999999997; and epsilon = 0.22800000000000004, win percentage = 0.6, loss = 3.5851852893829346, 2023-05-13 12:58:44
+1Episode no = 12870; won: True; Q(s,a) = 45.12345; reward = 232.92000000000002; and epsilon = 0.22599999999999998, win percentage = 0.7, loss = 0.23868033289909363, 2023-05-13 12:59:49
+1Episode no = 12880; won: True; Q(s,a) = 46.1718; reward = 226.76; and epsilon = 0.22400000000000003, win percentage = 0.6, loss = 0.8045874834060669, 2023-05-13 13:00:56
+1Episode no = 12890; won: True; Q(s,a) = 44.85668; reward = 280.1; and epsilon = 0.22199999999999998, win percentage = 0.8, loss = 0.37047576904296875, 2023-05-13 13:02:05
+1Episode no = 12900; won: True; Q(s,a) = 45.4819; reward = 282.29999999999995; and epsilon = 0.22000000000000003, win percentage = 0.8, loss = 3.5878641605377197, 2023-05-13 13:03:08
+1Episode no = 12910; won: True; Q(s,a) = 44.53347; reward = 259.19999999999993; and epsilon = 0.21799999999999997, win percentage = 0.7, loss = 0.2651950716972351, 2023-05-13 13:04:10
+1Episode no = 12920; won: True; Q(s,a) = 44.847054; reward = 230.62; and epsilon = 0.21600000000000003, win percentage = 0.7, loss = 3.3828847408294678, 2023-05-13 13:05:12
+1Episode no = 12930; won: True; Q(s,a) = 46.254597; reward = 185.57999999999998; and epsilon = 0.21399999999999997, win percentage = 0.6, loss = 0.5721105337142944, 2023-05-13 13:06:13
+1Episode no = 12940; won: True; Q(s,a) = 44.38244; reward = 267.28; and epsilon = 0.21200000000000002, win percentage = 0.8, loss = 0.37692970037460327, 2023-05-13 13:07:13
+1Episode no = 12950; won: True; Q(s,a) = 48.00527; reward = 262.96; and epsilon = 0.21000000000000002, win percentage = 0.9, loss = 0.6856355667114258, 2023-05-13 13:08:15
+1Episode no = 12960; won: True; Q(s,a) = 49.653214; reward = 199.2; and epsilon = 0.20800000000000002, win percentage = 0.7, loss = 3.8205041885375977, 2023-05-13 13:09:18
+1Episode no = 12970; won: True; Q(s,a) = 44.252495; reward = 236.99999999999994; and epsilon = 0.20600000000000002, win percentage = 0.8, loss = 0.48759353160858154, 2023-05-13 13:10:20
+1Episode no = 12980; won: True; Q(s,a) = 45.577015; reward = 238.79999999999995; and epsilon = 0.20400000000000001, win percentage = 0.9, loss = 0.462557852268219, 2023-05-13 13:11:21
+1Episode no = 12990; won: False; Q(s,a) = 47.608353; reward = 94.72000000000003; and epsilon = 0.202, win percentage = 0.7, loss = 0.257025808095932, 2023-05-13 13:12:20
+1Episode no = 13000; won: True; Q(s,a) = 46.351234; reward = 156.28; and epsilon = 0.2, win percentage = 0.9, loss = 0.34125036001205444, 2023-05-13 13:13:38
+1Episode no = 13010; won: True; Q(s,a) = 46.88257; reward = 320.06; and epsilon = 0.198, win percentage = 0.9, loss = 0.529933750629425, 2023-05-13 13:14:58
+1Episode no = 13020; won: True; Q(s,a) = 44.740253; reward = 251.09999999999994; and epsilon = 0.196, win percentage = 0.9, loss = 0.21820354461669922, 2023-05-13 13:15:58
+1Episode no = 13030; won: True; Q(s,a) = 42.589863; reward = 194.95999999999992; and epsilon = 0.194, win percentage = 0.9, loss = 6.601203918457031, 2023-05-13 13:17:00
+1Episode no = 13040; won: True; Q(s,a) = 44.889214; reward = 231.36; and epsilon = 0.192, win percentage = 0.7, loss = 0.41131460666656494, 2023-05-13 13:18:01
+1Episode no = 13050; won: True; Q(s,a) = 44.752293; reward = 234.55999999999995; and epsilon = 0.19, win percentage = 0.9, loss = 0.38447707891464233, 2023-05-13 13:19:01
+1Episode no = 13060; won: True; Q(s,a) = 43.59381; reward = 226.84; and epsilon = 0.188, win percentage = 0.9, loss = 0.3002432584762573, 2023-05-13 13:20:04
+1Episode no = 13070; won: True; Q(s,a) = 43.172638; reward = 173.5; and epsilon = 0.186, win percentage = 0.8, loss = 0.20064805448055267, 2023-05-13 13:21:10
+1Episode no = 13080; won: False; Q(s,a) = 44.75807; reward = -46.52000000000002; and epsilon = 0.184, win percentage = 0.7, loss = 0.34794536232948303, 2023-05-13 13:22:14
+1Episode no = 13090; won: False; Q(s,a) = 45.447742; reward = 114.86000000000001; and epsilon = 0.182, win percentage = 0.8, loss = 0.3857170343399048, 2023-05-13 13:23:16
+1Episode no = 13100; won: False; Q(s,a) = 46.39217; reward = 53.480000000000004; and epsilon = 0.18, win percentage = 0.3, loss = 0.27584919333457947, 2023-05-13 13:24:18
+1Episode no = 13110; won: True; Q(s,a) = 44.91615; reward = 224.05999999999995; and epsilon = 0.178, win percentage = 1.0, loss = 0.6950147747993469, 2023-05-13 13:25:22
+1Episode no = 13120; won: False; Q(s,a) = 49.6126; reward = 79.17999999999999; and epsilon = 0.176, win percentage = 0.8, loss = 0.0747976154088974, 2023-05-13 13:26:22
+1Episode no = 13130; won: True; Q(s,a) = 45.615437; reward = 247.57999999999998; and epsilon = 0.17400000000000004, win percentage = 0.8, loss = 0.3112597167491913, 2023-05-13 13:27:21
+1Episode no = 13140; won: True; Q(s,a) = 44.208332; reward = 200.82; and epsilon = 0.17200000000000004, win percentage = 0.9, loss = 0.3242645859718323, 2023-05-13 13:28:22
+1Episode no = 13150; won: True; Q(s,a) = 45.066708; reward = 286.82; and epsilon = 0.17000000000000004, win percentage = 0.8, loss = 0.3724468946456909, 2023-05-13 13:29:22
+1Episode no = 13160; won: True; Q(s,a) = 44.868546; reward = 281.96; and epsilon = 0.16800000000000004, win percentage = 1.0, loss = 0.13841956853866577, 2023-05-13 13:30:23
+1Episode no = 13170; won: False; Q(s,a) = 45.883396; reward = -7.519999999999975; and epsilon = 0.16600000000000004, win percentage = 0.8, loss = 0.8491820096969604, 2023-05-13 13:31:27
+1Episode no = 13180; won: True; Q(s,a) = 44.248974; reward = 212.32; and epsilon = 0.16400000000000003, win percentage = 1.0, loss = 0.543067455291748, 2023-05-13 13:32:27
+1Episode no = 13190; won: True; Q(s,a) = 45.431805; reward = 289.86; and epsilon = 0.16200000000000003, win percentage = 0.9, loss = 0.4071640372276306, 2023-05-13 13:33:29
+1Episode no = 13200; won: True; Q(s,a) = 41.60382; reward = 119.60000000000001; and epsilon = 0.16000000000000003, win percentage = 1.0, loss = 0.5712776184082031, 2023-05-13 13:34:31
+1Episode no = 13210; won: True; Q(s,a) = 44.835228; reward = 224.54000000000002; and epsilon = 0.15800000000000003, win percentage = 0.8, loss = 0.21523922681808472, 2023-05-13 13:35:34
+1Episode no = 13220; won: False; Q(s,a) = 46.731804; reward = 29.000000000000007; and epsilon = 0.15600000000000003, win percentage = 0.8, loss = 0.3576042354106903, 2023-05-13 13:36:34
+1Episode no = 13230; won: True; Q(s,a) = 46.298195; reward = 285.05999999999995; and epsilon = 0.15400000000000003, win percentage = 0.9, loss = 0.7049320340156555, 2023-05-13 13:37:35
+1Episode no = 13240; won: True; Q(s,a) = 44.27245; reward = 252.65999999999997; and epsilon = 0.15200000000000002, win percentage = 1.0, loss = 0.16713504493236542, 2023-05-13 13:38:35
+1Episode no = 13250; won: True; Q(s,a) = 45.634453; reward = 240.77999999999992; and epsilon = 0.15000000000000002, win percentage = 1.0, loss = 0.21669767796993256, 2023-05-13 13:39:35
+1Episode no = 13260; won: True; Q(s,a) = 44.69817; reward = 200.11999999999998; and epsilon = 0.148, win percentage = 1.0, loss = 3.4245574474334717, 2023-05-13 13:40:34
+1Episode no = 13270; won: False; Q(s,a) = 46.62829; reward = -2.3000000000000065; and epsilon = 0.146, win percentage = 0.9, loss = 0.16713793575763702, 2023-05-13 13:41:35
+1Episode no = 13280; won: True; Q(s,a) = 46.154217; reward = 275.53999999999996; and epsilon = 0.144, win percentage = 1.0, loss = 0.1557224839925766, 2023-05-13 13:42:38
+1Episode no = 13290; won: True; Q(s,a) = 44.579037; reward = 249.06000000000003; and epsilon = 0.142, win percentage = 1.0, loss = 0.7042837738990784, 2023-05-13 13:43:40
+1Episode no = 13300; won: True; Q(s,a) = 44.566265; reward = 280.2199999999999; and epsilon = 0.13999999999999999, win percentage = 1.0, loss = 0.6046092510223389, 2023-05-13 13:44:41
+1Episode no = 13310; won: False; Q(s,a) = 45.88993; reward = 119.58; and epsilon = 0.13799999999999998, win percentage = 0.9, loss = 0.8603609800338745, 2023-05-13 13:45:47
+1Episode no = 13320; won: True; Q(s,a) = 46.07397; reward = 201.48000000000002; and epsilon = 0.13599999999999998, win percentage = 1.0, loss = 0.40417107939720154, 2023-05-13 13:46:50
+1Episode no = 13330; won: True; Q(s,a) = 46.38586; reward = 266.3399999999998; and epsilon = 0.13399999999999998, win percentage = 1.0, loss = 0.6156253814697266, 2023-05-13 13:47:53
+1Episode no = 13340; won: True; Q(s,a) = 45.686935; reward = 244.35999999999999; and epsilon = 0.13199999999999998, win percentage = 1.0, loss = 0.40638428926467896, 2023-05-13 13:48:55
+1Episode no = 13350; won: True; Q(s,a) = 44.485825; reward = 276.40000000000003; and epsilon = 0.12999999999999998, win percentage = 0.9, loss = 0.14964599907398224, 2023-05-13 13:49:59
+1Episode no = 13360; won: True; Q(s,a) = 47.52549; reward = 236.57999999999998; and epsilon = 0.12799999999999997, win percentage = 0.9, loss = 0.7321735620498657, 2023-05-13 13:51:03
+1Episode no = 13370; won: True; Q(s,a) = 46.146507; reward = 283.53999999999996; and epsilon = 0.12599999999999997, win percentage = 1.0, loss = 0.31441375613212585, 2023-05-13 13:52:07
+1Episode no = 13380; won: False; Q(s,a) = 44.130768; reward = 39.84; and epsilon = 0.12400000000000003, win percentage = 0.9, loss = 0.5371829271316528, 2023-05-13 13:53:11
+1Episode no = 13390; won: True; Q(s,a) = 44.257595; reward = 296.64; and epsilon = 0.12200000000000003, win percentage = 1.0, loss = 0.45129093527793884, 2023-05-13 13:54:15
+1Episode no = 13400; won: True; Q(s,a) = 46.525074; reward = 234.17999999999998; and epsilon = 0.12000000000000002, win percentage = 1.0, loss = 0.5099301338195801, 2023-05-13 13:55:19
+1Episode no = 13410; won: True; Q(s,a) = 45.264946; reward = 278.08; and epsilon = 0.11800000000000002, win percentage = 0.9, loss = 3.58081316947937, 2023-05-13 13:56:24
+1Episode no = 13420; won: True; Q(s,a) = 46.469875; reward = 215.35999999999996; and epsilon = 0.11600000000000002, win percentage = 1.0, loss = 0.26763200759887695, 2023-05-13 13:57:25
+1Episode no = 13430; won: True; Q(s,a) = 44.735546; reward = 237.07999999999993; and epsilon = 0.11400000000000002, win percentage = 1.0, loss = 0.5756691694259644, 2023-05-13 13:58:31
+1Episode no = 13440; won: True; Q(s,a) = 46.232914; reward = 244.33999999999997; and epsilon = 0.11200000000000002, win percentage = 1.0, loss = 3.9205355644226074, 2023-05-13 13:59:34
+1Episode no = 13450; won: True; Q(s,a) = 44.68823; reward = 274.04; and epsilon = 0.11000000000000001, win percentage = 1.0, loss = 3.4336369037628174, 2023-05-13 14:00:37
+1Episode no = 13460; won: False; Q(s,a) = 44.355354; reward = 57.79999999999994; and epsilon = 0.10800000000000001, win percentage = 0.9, loss = 0.6158010363578796, 2023-05-13 14:01:40
+1Episode no = 13470; won: True; Q(s,a) = 45.623642; reward = 176.48000000000002; and epsilon = 0.10600000000000001, win percentage = 0.9, loss = 0.3048586845397949, 2023-05-13 14:02:47
+1Episode no = 13480; won: True; Q(s,a) = 45.13195; reward = 253.20000000000002; and epsilon = 0.10400000000000001, win percentage = 1.0, loss = 0.534165620803833, 2023-05-13 14:03:51
+1Episode no = 13490; won: True; Q(s,a) = 44.2265; reward = 323.11999999999995; and epsilon = 0.10200000000000001, win percentage = 1.0, loss = 3.2648935317993164, 2023-05-13 14:04:55
+1Episode no = 13500; won: True; Q(s,a) = 43.841213; reward = 294.76; and epsilon = 0.1, win percentage = 1.0, loss = 0.35048288106918335, 2023-05-13 14:06:00
+1Episode no = 13510; won: True; Q(s,a) = 47.289032; reward = 247.04000000000008; and epsilon = 0.1, win percentage = 0.9, loss = 0.9960336685180664, 2023-05-13 14:07:05
+1Episode no = 13520; won: True; Q(s,a) = 45.83182; reward = 199.83999999999978; and epsilon = 0.1, win percentage = 1.0, loss = 0.4072234630584717, 2023-05-13 14:08:09
+1Episode no = 13530; won: True; Q(s,a) = 44.09256; reward = 208.24; and epsilon = 0.1, win percentage = 1.0, loss = 1.089456558227539, 2023-05-13 14:09:13
+1Episode no = 13540; won: True; Q(s,a) = 46.191616; reward = 293.93999999999994; and epsilon = 0.1, win percentage = 1.0, loss = 3.5865697860717773, 2023-05-13 14:10:17
+1Episode no = 13550; won: True; Q(s,a) = 47.801395; reward = 264.0799999999999; and epsilon = 0.1, win percentage = 1.0, loss = 0.7039514780044556, 2023-05-13 14:11:20
+1Episode no = 13560; won: True; Q(s,a) = 44.11219; reward = 257.83999999999986; and epsilon = 0.1, win percentage = 1.0, loss = 1.102338433265686, 2023-05-13 14:12:22
+1Episode no = 13570; won: True; Q(s,a) = 46.876316; reward = 246.69999999999996; and epsilon = 0.1, win percentage = 1.0, loss = 0.3369092643260956, 2023-05-13 14:13:26
+1Episode no = 13580; won: True; Q(s,a) = 44.986717; reward = 253.89999999999998; and epsilon = 0.1, win percentage = 1.0, loss = 0.37066376209259033, 2023-05-13 14:14:31
+1Episode no = 13590; won: True; Q(s,a) = 44.158348; reward = 208.37999999999994; and epsilon = 0.1, win percentage = 1.0, loss = 0.140814870595932, 2023-05-13 14:15:35
+1Episode no = 13600; won: True; Q(s,a) = 49.330124; reward = 144.95999999999998; and epsilon = 0.1, win percentage = 1.0, loss = 0.19478411972522736, 2023-05-13 14:16:40
+1Episode no = 13610; won: True; Q(s,a) = 48.66181; reward = 286.5199999999999; and epsilon = 0.1, win percentage = 0.7, loss = 0.7468104958534241, 2023-05-13 14:17:46
+1Episode no = 13620; won: True; Q(s,a) = 47.923275; reward = 285.41999999999996; and epsilon = 0.1, win percentage = 1.0, loss = 0.7217099666595459, 2023-05-13 14:18:47
+1Episode no = 13630; won: True; Q(s,a) = 45.826424; reward = 290.48; and epsilon = 0.1, win percentage = 1.0, loss = 0.3989414572715759, 2023-05-13 14:19:49
+1Episode no = 13640; won: True; Q(s,a) = 44.253082; reward = 285.94; and epsilon = 0.1, win percentage = 1.0, loss = 0.4099659323692322, 2023-05-13 14:20:54
+1Episode no = 13650; won: True; Q(s,a) = 50.776703; reward = 282.06000000000006; and epsilon = 0.1, win percentage = 1.0, loss = 0.35719406604766846, 2023-05-13 14:21:56
+1Episode no = 13660; won: True; Q(s,a) = 44.221066; reward = 195.84; and epsilon = 0.1, win percentage = 1.0, loss = 0.6382160186767578, 2023-05-13 14:22:59
+1Episode no = 13670; won: True; Q(s,a) = 44.284782; reward = 298.52; and epsilon = 0.1, win percentage = 1.0, loss = 0.46473807096481323, 2023-05-13 14:24:02
+1Episode no = 13680; won: True; Q(s,a) = 45.073154; reward = 260.31999999999994; and epsilon = 0.1, win percentage = 0.9, loss = 0.8737432360649109, 2023-05-13 14:25:05
+1Episode no = 13690; won: True; Q(s,a) = 45.77785; reward = 232.04000000000002; and epsilon = 0.1, win percentage = 1.0, loss = 0.36285200715065, 2023-05-13 14:26:11
+1Episode no = 13700; won: True; Q(s,a) = 44.632713; reward = 283.55999999999995; and epsilon = 0.1, win percentage = 0.7, loss = 0.43364202976226807, 2023-05-13 14:27:14
+1Episode no = 13710; won: True; Q(s,a) = 43.645245; reward = 296.24; and epsilon = 0.1, win percentage = 0.9, loss = 1.1247289180755615, 2023-05-13 14:28:18
+1Episode no = 13720; won: True; Q(s,a) = 44.758762; reward = 234.7199999999999; and epsilon = 0.1, win percentage = 1.0, loss = 0.42830657958984375, 2023-05-13 14:29:21
+1Episode no = 13730; won: True; Q(s,a) = 44.972313; reward = 237.67999999999995; and epsilon = 0.1, win percentage = 1.0, loss = 0.3580165505409241, 2023-05-13 14:30:26
+1Episode no = 13740; won: True; Q(s,a) = 44.00809; reward = 188.17999999999995; and epsilon = 0.1, win percentage = 1.0, loss = 0.21232131123542786, 2023-05-13 14:31:30
+1Episode no = 13750; won: True; Q(s,a) = 45.065994; reward = 232.54; and epsilon = 0.1, win percentage = 1.0, loss = 0.5496293306350708, 2023-05-13 14:32:32
+1Episode no = 13760; won: True; Q(s,a) = 45.246754; reward = 294.15999999999997; and epsilon = 0.1, win percentage = 1.0, loss = 0.2893643379211426, 2023-05-13 14:33:35
+1Episode no = 13770; won: True; Q(s,a) = 45.10861; reward = 253.74; and epsilon = 0.1, win percentage = 1.0, loss = 0.6337457299232483, 2023-05-13 14:34:40
+1Episode no = 13780; won: False; Q(s,a) = 45.859303; reward = 54.860000000000014; and epsilon = 0.1, win percentage = 0.9, loss = 0.40732231736183167, 2023-05-13 14:35:45
+1Episode no = 13790; won: True; Q(s,a) = 46.840504; reward = 281.2199999999999; and epsilon = 0.1, win percentage = 1.0, loss = 0.3577534556388855, 2023-05-13 14:36:48
+1Episode no = 13800; won: True; Q(s,a) = 45.12292; reward = 275.4999999999999; and epsilon = 0.1, win percentage = 1.0, loss = 0.441402792930603, 2023-05-13 14:37:51
+1Episode no = 13810; won: True; Q(s,a) = 44.982307; reward = 197.69999999999993; and epsilon = 0.1, win percentage = 1.0, loss = 0.5974529981613159, 2023-05-13 14:38:54
+1Episode no = 13820; won: True; Q(s,a) = 45.01711; reward = 180.68; and epsilon = 0.1, win percentage = 1.0, loss = 0.793220043182373, 2023-05-13 14:39:59
+1Episode no = 13830; won: True; Q(s,a) = 45.72695; reward = 291.14; and epsilon = 0.1, win percentage = 0.9, loss = 3.49126935005188, 2023-05-13 14:41:00
+1Episode no = 13840; won: True; Q(s,a) = 45.570847; reward = 301.22; and epsilon = 0.1, win percentage = 0.9, loss = 3.57442045211792, 2023-05-13 14:42:04
+1Episode no = 13850; won: False; Q(s,a) = 44.066105; reward = 17.079999999999973; and epsilon = 0.1, win percentage = 0.9, loss = 0.5439869165420532, 2023-05-13 14:43:08
+1Episode no = 13860; won: True; Q(s,a) = 47.475037; reward = 302.1; and epsilon = 0.1, win percentage = 0.9, loss = 0.4981558322906494, 2023-05-13 14:44:11
+1Episode no = 13870; won: True; Q(s,a) = 43.579468; reward = 369.03999999999996; and epsilon = 0.1, win percentage = 1.0, loss = 0.38648682832717896, 2023-05-13 14:45:13
+1Episode no = 13880; won: True; Q(s,a) = 44.02585; reward = 242.67999999999986; and epsilon = 0.1, win percentage = 1.0, loss = 0.45625704526901245, 2023-05-13 14:46:15
+1Episode no = 13890; won: True; Q(s,a) = 44.129776; reward = 215.49999999999997; and epsilon = 0.1, win percentage = 1.0, loss = 0.8024113178253174, 2023-05-13 14:47:18
+1Episode no = 13900; won: True; Q(s,a) = 52.409424; reward = 300.76; and epsilon = 0.1, win percentage = 1.0, loss = 0.8472858667373657, 2023-05-13 14:48:20
+1Episode no = 13910; won: True; Q(s,a) = 44.733253; reward = 228.46; and epsilon = 0.1, win percentage = 1.0, loss = 1.184821367263794, 2023-05-13 14:49:24
+1Episode no = 13920; won: True; Q(s,a) = 47.963966; reward = 203.43999999999983; and epsilon = 0.1, win percentage = 1.0, loss = 0.26084446907043457, 2023-05-13 14:50:30
+1Episode no = 13930; won: True; Q(s,a) = 45.48713; reward = 301.5799999999999; and epsilon = 0.1, win percentage = 1.0, loss = 0.365943044424057, 2023-05-13 14:51:36
+1Episode no = 13940; won: True; Q(s,a) = 48.65798; reward = 251.21999999999994; and epsilon = 0.1, win percentage = 1.0, loss = 0.9250813126564026, 2023-05-13 14:52:40
+1Episode no = 13950; won: True; Q(s,a) = 52.87393; reward = 304.18; and epsilon = 0.1, win percentage = 0.9, loss = 0.5439949631690979, 2023-05-13 14:53:44
+1Episode no = 13960; won: True; Q(s,a) = 44.263233; reward = 208.09999999999997; and epsilon = 0.1, win percentage = 1.0, loss = 1.0222598314285278, 2023-05-13 14:54:47
+1Episode no = 13970; won: True; Q(s,a) = 44.55859; reward = 265.49999999999994; and epsilon = 0.1, win percentage = 1.0, loss = 0.08336286246776581, 2023-05-13 14:55:50
+1Episode no = 13980; won: True; Q(s,a) = 44.766342; reward = 327.9; and epsilon = 0.1, win percentage = 1.0, loss = 0.20554901659488678, 2023-05-13 14:56:52
+1Episode no = 13990; won: True; Q(s,a) = 47.86063; reward = 273.38; and epsilon = 0, win percentage = 1.0, loss = 0.6423159837722778, 2023-05-13 14:57:58
+1Episode no = 14000; won: False; Q(s,a) = 39.853916; reward = -232.48000000000008; and epsilon = 0.4, win percentage = 0.9, loss = 3.4716989994049072, 2023-05-13 14:59:23
+Episode no = 12010; won: True; Q(s,a) = 53.706795; reward = 248.42; and epsilon = 0.0, win percentage = 1.0, 2023-05-13 11:29:50
+Episode no = 12020; won: True; Q(s,a) = 45.047962; reward = 150.64; and epsilon = 0.0, win percentage = 1.0, 2023-05-13 11:30:57
+Episode no = 12030; won: True; Q(s,a) = 44.760857; reward = 106.60000000000001; and epsilon = 0.0, win percentage = 1.0, 2023-05-13 11:32:01
+Episode no = 12040; won: True; Q(s,a) = 47.891365; reward = 154.88; and epsilon = 0.0, win percentage = 0.9, 2023-05-13 11:33:03
+Episode no = 12050; won: False; Q(s,a) = 47.977768; reward = -4.459999999999994; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 11:34:05
+Episode no = 12060; won: False; Q(s,a) = 53.54359; reward = -17.799999999999997; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 11:35:09
+Episode no = 12070; won: True; Q(s,a) = 45.824574; reward = 154.46; and epsilon = 0.0, win percentage = 0.9, 2023-05-13 11:36:16
+Episode no = 12080; won: True; Q(s,a) = 45.13797; reward = 131.56; and epsilon = 0.0, win percentage = 0.8, 2023-05-13 11:37:16
+Episode no = 12090; won: True; Q(s,a) = 51.200188; reward = 130.48000000000002; and epsilon = 0.0, win percentage = 0.9, 2023-05-13 11:38:15
+Episode no = 12100; won: True; Q(s,a) = 49.961124; reward = 128.66; and epsilon = 0.0, win percentage = 0.8, 2023-05-13 11:39:17
+Episode no = 12110; won: True; Q(s,a) = 44.941456; reward = 185.66; and epsilon = 0.0, win percentage = 0.8, 2023-05-13 11:40:22
+Episode no = 12120; won: True; Q(s,a) = 45.15115; reward = 164.74; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 11:41:23
+Episode no = 12130; won: True; Q(s,a) = 44.770416; reward = 161.6; and epsilon = 0.0, win percentage = 1.0, 2023-05-13 11:42:24
+Episode no = 12140; won: True; Q(s,a) = 41.41385; reward = 80.96000000000001; and epsilon = 0.0, win percentage = 0.9, 2023-05-13 11:43:31
+Episode no = 12150; won: True; Q(s,a) = 47.266994; reward = 174.42000000000002; and epsilon = 0.0, win percentage = 0.9, 2023-05-13 11:44:34
+Episode no = 12160; won: True; Q(s,a) = 50.378483; reward = 158.72; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 11:45:36
+Episode no = 12170; won: True; Q(s,a) = 45.710007; reward = 157.32; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 11:46:36
+Episode no = 12180; won: True; Q(s,a) = 47.21932; reward = 83.78; and epsilon = 0.0, win percentage = 0.9, 2023-05-13 11:47:38
+Episode no = 12190; won: False; Q(s,a) = 52.12385; reward = 8.420000000000012; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 11:48:38
+Episode no = 12200; won: True; Q(s,a) = 45.50963; reward = 170.78; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 11:49:42
+Episode no = 12210; won: True; Q(s,a) = 54.119984; reward = 129.02; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 11:50:48
+Episode no = 12220; won: True; Q(s,a) = 43.00526; reward = 112.42; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 11:51:54
+Episode no = 12230; won: True; Q(s,a) = 44.758755; reward = 193.42; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 11:52:58
+Episode no = 12240; won: False; Q(s,a) = 47.840614; reward = 74.70000000000002; and epsilon = 0.0, win percentage = 0.4, 2023-05-13 11:53:59
+Episode no = 12250; won: True; Q(s,a) = 44.453644; reward = 143.8; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 11:55:01
+Episode no = 12260; won: True; Q(s,a) = 39.29442; reward = 109.96000000000001; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 11:56:06
+Episode no = 12270; won: True; Q(s,a) = 42.641808; reward = 181.98; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 11:57:10
+Episode no = 12280; won: True; Q(s,a) = 46.83608; reward = 56.72; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 11:58:08
+Episode no = 12290; won: True; Q(s,a) = 49.617023; reward = 199.07999999999993; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 11:59:07
+Episode no = 12300; won: False; Q(s,a) = 47.057457; reward = 48.86; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 12:00:08
+Episode no = 12310; won: False; Q(s,a) = 57.111874; reward = 66.0; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 12:01:13
+Episode no = 12320; won: True; Q(s,a) = 58.704056; reward = 133.88; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 12:02:16
+Episode no = 12330; won: False; Q(s,a) = 48.22695; reward = -9.019999999999996; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 12:03:16
+Episode no = 12340; won: False; Q(s,a) = 50.99776; reward = 39.72; and epsilon = 0.0, win percentage = 0.4, 2023-05-13 12:04:20
+Episode no = 12350; won: True; Q(s,a) = 46.06606; reward = 183.7; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 12:05:22
+Episode no = 12360; won: True; Q(s,a) = 46.08799; reward = 171.38; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 12:06:25
+Episode no = 12370; won: True; Q(s,a) = 50.041397; reward = 173.0; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 12:07:31
+Episode no = 12380; won: True; Q(s,a) = 43.906105; reward = 214.78000000000003; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 12:08:30
+Episode no = 12390; won: False; Q(s,a) = 51.9318; reward = 58.34; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 12:09:29
+Episode no = 12400; won: True; Q(s,a) = 48.22695; reward = 131.54000000000002; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 12:10:33
+Episode no = 12410; won: False; Q(s,a) = 44.63583; reward = 20.440000000000005; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 12:11:33
+Episode no = 12420; won: False; Q(s,a) = 53.64176; reward = 72.78; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 12:12:36
+Episode no = 12430; won: False; Q(s,a) = 48.624016; reward = 15.280000000000001; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 12:13:37
+Episode no = 12440; won: True; Q(s,a) = 45.957108; reward = 266.78; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 12:14:40
+Episode no = 12450; won: True; Q(s,a) = 47.932667; reward = 223.77999999999997; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 12:15:40
+Episode no = 12460; won: True; Q(s,a) = 50.040165; reward = 173.33999999999995; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 12:16:40
+Episode no = 12470; won: False; Q(s,a) = 48.79393; reward = -40.15999999999997; and epsilon = 0.0, win percentage = 0.4, 2023-05-13 12:17:43
+Episode no = 12480; won: False; Q(s,a) = 47.83833; reward = 34.220000000000006; and epsilon = 0.0, win percentage = 0.4, 2023-05-13 12:18:45
+Episode no = 12490; won: True; Q(s,a) = 46.429287; reward = 218.44; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 12:19:50
+Episode no = 12500; won: False; Q(s,a) = 49.095684; reward = 52.860000000000014; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 12:20:50
+Episode no = 12510; won: False; Q(s,a) = 45.969193; reward = 15.580000000000052; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 12:21:52
+Episode no = 12520; won: True; Q(s,a) = 48.51005; reward = 155.72; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 12:22:59
+Episode no = 12530; won: False; Q(s,a) = 54.557716; reward = 67.87999999999995; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 12:24:04
+Episode no = 12540; won: False; Q(s,a) = 54.605873; reward = 14.860000000000003; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 12:25:06
+Episode no = 12550; won: True; Q(s,a) = 63.277786; reward = 181.97999999999996; and epsilon = 0.0, win percentage = 0.4, 2023-05-13 12:26:10
+Episode no = 12560; won: False; Q(s,a) = 49.383053; reward = 68.14; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 12:27:10
+Episode no = 12570; won: False; Q(s,a) = 51.595814; reward = 72.96000000000001; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 12:28:09
+Episode no = 12580; won: False; Q(s,a) = 55.91774; reward = 5.160000000000015; and epsilon = 0.0, win percentage = 0.4, 2023-05-13 12:29:17
+Episode no = 12590; won: False; Q(s,a) = 64.469696; reward = 99.63999999999999; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 12:30:20
+Episode no = 12600; won: False; Q(s,a) = 55.058796; reward = 26.920000000000005; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 12:31:24
+Episode no = 12610; won: True; Q(s,a) = 56.082012; reward = 135.36; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 12:32:25
+Episode no = 12620; won: False; Q(s,a) = 46.1749; reward = 18.10000000000001; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 12:33:32
+Episode no = 12630; won: False; Q(s,a) = 56.40818; reward = -7.459999999999982; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 12:34:36
+Episode no = 12640; won: False; Q(s,a) = 52.45829; reward = 5.080000000000007; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 12:35:38
+Episode no = 12650; won: True; Q(s,a) = 61.22005; reward = 218.07999999999998; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 12:36:38
+Episode no = 12660; won: False; Q(s,a) = 55.63202; reward = 53.199999999999974; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 12:37:37
+Episode no = 12670; won: False; Q(s,a) = 48.742638; reward = 70.74; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 12:38:41
+Episode no = 12680; won: True; Q(s,a) = 54.735878; reward = 188.48; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 12:39:41
+Episode no = 12690; won: False; Q(s,a) = 61.855038; reward = 17.220000000000006; and epsilon = 0.0, win percentage = 0.4, 2023-05-13 12:40:42
+Episode no = 12700; won: True; Q(s,a) = 56.967087; reward = 140.12; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 12:41:45
+Episode no = 12710; won: False; Q(s,a) = 53.66246; reward = 34.56000000000002; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 12:42:49
+Episode no = 12720; won: False; Q(s,a) = 56.916492; reward = 57.18000000000001; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 12:43:53
+Episode no = 12730; won: False; Q(s,a) = 57.15004; reward = -63.35999999999997; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 12:44:58
+Episode no = 12740; won: False; Q(s,a) = 54.496685; reward = -6.039999999999986; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 12:46:01
+Episode no = 12750; won: False; Q(s,a) = 60.391285; reward = 16.17999999999999; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 12:47:01
+Episode no = 12760; won: False; Q(s,a) = 56.844532; reward = -40.60000000000002; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 12:48:01
+Episode no = 12770; won: False; Q(s,a) = 50.93584; reward = -24.66; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 12:49:02
+Episode no = 12780; won: False; Q(s,a) = 56.60709; reward = 88.5; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 12:50:06
+Episode no = 12790; won: False; Q(s,a) = 52.105213; reward = 15.40000000000001; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 12:51:09
+Episode no = 12800; won: False; Q(s,a) = 54.708084; reward = -37.11999999999999; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 12:52:15
+Episode no = 12810; won: False; Q(s,a) = 54.622097; reward = 70.9; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 12:53:22
+Episode no = 12820; won: False; Q(s,a) = 53.572987; reward = 70.19999999999999; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 12:54:25
+Episode no = 12830; won: True; Q(s,a) = 58.375755; reward = 138.78; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 12:55:31
+Episode no = 12840; won: False; Q(s,a) = 48.33946; reward = 38.36; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 12:56:36
+Episode no = 12850; won: True; Q(s,a) = 49.24721; reward = 176.34; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 12:57:42
+Episode no = 12860; won: False; Q(s,a) = 46.92896; reward = 51.02; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 12:58:44
+Episode no = 12870; won: False; Q(s,a) = 50.343903; reward = 5.999999999999979; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 12:59:49
+Episode no = 12880; won: False; Q(s,a) = 48.855167; reward = 20.320000000000018; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 13:00:56
+Episode no = 12890; won: False; Q(s,a) = 44.680397; reward = 8.700000000000003; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 13:02:05
+Episode no = 12900; won: False; Q(s,a) = 46.979473; reward = 17.72000000000001; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 13:03:09
+Episode no = 12910; won: False; Q(s,a) = 50.64279; reward = 39.42000000000001; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 13:04:10
+Episode no = 12920; won: False; Q(s,a) = 54.496685; reward = 61.2; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 13:05:12
+Episode no = 12930; won: False; Q(s,a) = 42.214012; reward = 71.77999999999997; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:06:13
+Episode no = 12940; won: False; Q(s,a) = 54.735878; reward = 3.8400000000000176; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:07:13
+Episode no = 12950; won: False; Q(s,a) = 51.595814; reward = 30.44000000000002; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 13:08:15
+Episode no = 12960; won: False; Q(s,a) = 52.23369; reward = 26.359999999999964; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 13:09:18
+Episode no = 12970; won: False; Q(s,a) = 57.15004; reward = 21.040000000000028; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:10:20
+Episode no = 12980; won: False; Q(s,a) = 43.53822; reward = 26.83999999999999; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:11:21
+Episode no = 12990; won: False; Q(s,a) = 64.739624; reward = 103.21999999999998; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:12:20
+Episode no = 13000; won: False; Q(s,a) = 46.61423; reward = 3.7400000000000038; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:13:55
+Episode no = 13010; won: False; Q(s,a) = 55.847065; reward = -56.9; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:14:58
+Episode no = 13020; won: False; Q(s,a) = 53.54359; reward = 71.75999999999999; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:15:58
+Episode no = 13030; won: False; Q(s,a) = 56.101833; reward = 10.380000000000042; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:17:00
+Episode no = 13040; won: False; Q(s,a) = 52.79772; reward = 45.36000000000002; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 13:18:01
+Episode no = 13050; won: False; Q(s,a) = 51.777607; reward = 68.54; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:19:01
+Episode no = 13060; won: False; Q(s,a) = 52.713375; reward = -40.95999999999999; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 13:20:04
+Episode no = 13070; won: False; Q(s,a) = 49.351856; reward = 57.9199999999999; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 13:21:10
+Episode no = 13080; won: True; Q(s,a) = 45.85917; reward = 227.84000000000003; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 13:22:14
+Episode no = 13090; won: False; Q(s,a) = 56.983612; reward = 35.780000000000015; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:23:16
+Episode no = 13100; won: True; Q(s,a) = 49.398483; reward = 186.27999999999997; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 13:24:18
+Episode no = 13110; won: False; Q(s,a) = 54.97481; reward = 1.0399999999999707; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:25:22
+Episode no = 13120; won: False; Q(s,a) = 52.23369; reward = 62.44; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:26:22
+Episode no = 13130; won: False; Q(s,a) = 61.78274; reward = -49.10000000000002; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:27:21
+Episode no = 13140; won: False; Q(s,a) = 47.16294; reward = -63.58; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:28:22
+Episode no = 13150; won: False; Q(s,a) = 51.67272; reward = 10.639999999999976; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:29:22
+Episode no = 13160; won: False; Q(s,a) = 51.595814; reward = -28.399999999999988; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:30:23
+Episode no = 13170; won: True; Q(s,a) = 84.30111; reward = 186.35999999999996; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 13:31:27
+Episode no = 13180; won: False; Q(s,a) = 53.0404; reward = 55.060000000000024; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:32:27
+Episode no = 13190; won: False; Q(s,a) = 49.913807; reward = 4.920000000000002; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:33:29
+Episode no = 13200; won: False; Q(s,a) = 62.923813; reward = -46.499999999999986; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:34:31
+Episode no = 13210; won: False; Q(s,a) = 55.037262; reward = -14.639999999999958; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:35:34
+Episode no = 13220; won: False; Q(s,a) = 58.86345; reward = 42.660000000000004; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:36:34
+Episode no = 13230; won: False; Q(s,a) = 55.847866; reward = -11.639999999999988; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 13:37:35
+Episode no = 13240; won: False; Q(s,a) = 48.39486; reward = -93.50000000000003; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:38:35
+Episode no = 13250; won: False; Q(s,a) = 63.810192; reward = 35.72; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:39:35
+Episode no = 13260; won: False; Q(s,a) = 55.26213; reward = -0.4199999999999946; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:40:34
+Episode no = 13270; won: True; Q(s,a) = 50.789803; reward = 155.76; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 13:41:35
+Episode no = 13280; won: False; Q(s,a) = 50.13806; reward = 48.49999999999999; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:42:38
+Episode no = 13290; won: False; Q(s,a) = 51.595814; reward = -78.06; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:43:40
+Episode no = 13300; won: False; Q(s,a) = 51.84213; reward = -17.760000000000005; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:44:41
+Episode no = 13310; won: False; Q(s,a) = 56.039993; reward = 103.14; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:45:47
+Episode no = 13320; won: False; Q(s,a) = 56.28256; reward = 12.240000000000023; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:46:50
+Episode no = 13330; won: False; Q(s,a) = 39.335903; reward = -62.54; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:47:53
+Episode no = 13340; won: False; Q(s,a) = 49.79926; reward = -95.14000000000001; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:48:55
+Episode no = 13350; won: False; Q(s,a) = 62.925034; reward = -62.640000000000065; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 13:49:59
+Episode no = 13360; won: False; Q(s,a) = 53.270313; reward = 68.10000000000001; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:51:03
+Episode no = 13370; won: False; Q(s,a) = 50.374157; reward = 53.74000000000001; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:52:07
+Episode no = 13380; won: False; Q(s,a) = 56.32472; reward = 60.460000000000036; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:53:11
+Episode no = 13390; won: False; Q(s,a) = 56.607117; reward = -5.740000000000003; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:54:15
+Episode no = 13400; won: False; Q(s,a) = 41.63528; reward = 12.240000000000027; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:55:20
+Episode no = 13410; won: False; Q(s,a) = 52.821964; reward = 45.440000000000005; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 13:56:24
+Episode no = 13420; won: False; Q(s,a) = 46.89065; reward = 57.019999999999946; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:57:25
+Episode no = 13430; won: False; Q(s,a) = 52.08064; reward = -8.140000000000013; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:58:31
+Episode no = 13440; won: False; Q(s,a) = 44.20869; reward = 45.71999999999997; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 13:59:34
+Episode no = 13450; won: False; Q(s,a) = 46.55841; reward = 41.160000000000004; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:00:37
+Episode no = 13460; won: True; Q(s,a) = 51.65475; reward = 173.8; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 14:01:40
+Episode no = 13470; won: False; Q(s,a) = 49.89988; reward = -16.619999999999994; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 14:02:47
+Episode no = 13480; won: False; Q(s,a) = 53.975662; reward = 27.38000000000001; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:03:51
+Episode no = 13490; won: False; Q(s,a) = 66.66044; reward = -101.31999999999991; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:04:55
+Episode no = 13500; won: False; Q(s,a) = 49.591553; reward = -135.14000000000001; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:06:00
+Episode no = 13510; won: False; Q(s,a) = 43.471027; reward = -78.28000000000004; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 14:07:05
+Episode no = 13520; won: False; Q(s,a) = 44.36818; reward = -46.660000000000004; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:08:09
+Episode no = 13530; won: False; Q(s,a) = 42.20736; reward = -99.98000000000003; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:09:13
+Episode no = 13540; won: False; Q(s,a) = 53.85835; reward = -20.17999999999997; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:10:17
+Episode no = 13550; won: False; Q(s,a) = 78.40006; reward = -88.27999999999986; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:11:20
+Episode no = 13560; won: False; Q(s,a) = 46.483593; reward = -119.64000000000006; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:12:22
+Episode no = 13570; won: False; Q(s,a) = 57.56695; reward = 25.859999999999957; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:13:26
+Episode no = 13580; won: False; Q(s,a) = 52.821964; reward = -164.06000000000003; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:14:31
+Episode no = 13590; won: False; Q(s,a) = 48.48437; reward = -42.66; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:15:35
+Episode no = 13600; won: False; Q(s,a) = 44.860622; reward = 37.040000000000006; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:16:40
+Episode no = 13610; won: False; Q(s,a) = 56.28256; reward = 8.319999999999965; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 14:17:46
+Episode no = 13620; won: False; Q(s,a) = 51.870018; reward = 14.640000000000015; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:18:47
+Episode no = 13630; won: False; Q(s,a) = 57.286892; reward = -22.459999999999976; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:19:49
+Episode no = 13640; won: False; Q(s,a) = 52.821964; reward = -94.37999999999995; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:20:54
+Episode no = 13650; won: False; Q(s,a) = 52.137466; reward = 0.4400000000000076; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:21:56
+Episode no = 13660; won: False; Q(s,a) = 43.605724; reward = -16.599999999999973; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:22:59
+Episode no = 13670; won: False; Q(s,a) = 52.821964; reward = -65.7; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:24:02
+Episode no = 13680; won: False; Q(s,a) = 50.887592; reward = -80.96000000000002; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 14:25:05
+Episode no = 13690; won: False; Q(s,a) = 43.166256; reward = -106.98000000000003; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:26:11
+Episode no = 13700; won: False; Q(s,a) = 48.153038; reward = 7.440000000000004; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 14:27:15
+Episode no = 13710; won: False; Q(s,a) = 46.26807; reward = -28.95999999999999; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 14:28:18
+Episode no = 13720; won: False; Q(s,a) = 51.54368; reward = 58.16000000000003; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:29:21
+Episode no = 13730; won: False; Q(s,a) = 53.09663; reward = 43.800000000000004; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:30:26
+Episode no = 13740; won: False; Q(s,a) = 40.01915; reward = -145.99999999999997; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:31:30
+Episode no = 13750; won: False; Q(s,a) = 52.08064; reward = 54.260000000000026; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:32:32
+Episode no = 13760; won: False; Q(s,a) = 53.148216; reward = -41.400000000000055; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:33:35
+Episode no = 13770; won: False; Q(s,a) = 45.98996; reward = 51.06000000000001; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:34:40
+Episode no = 13780; won: False; Q(s,a) = 49.373116; reward = 64.34; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:35:45
+Episode no = 13790; won: False; Q(s,a) = 45.035458; reward = 7.640000000000023; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:36:48
+Episode no = 13800; won: False; Q(s,a) = 43.517086; reward = 88.72; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:37:51
+Episode no = 13810; won: False; Q(s,a) = 37.948837; reward = -100.10000000000002; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:38:54
+Episode no = 13820; won: False; Q(s,a) = 43.480984; reward = 20.020000000000024; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:39:59
+Episode no = 13830; won: False; Q(s,a) = 53.093773; reward = 39.48000000000001; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 14:41:00
+Episode no = 13840; won: False; Q(s,a) = 79.848724; reward = 20.16; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 14:42:04
+Episode no = 13850; won: True; Q(s,a) = 50.878246; reward = 119.94000000000003; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 14:43:08
+Episode no = 13860; won: False; Q(s,a) = 47.899002; reward = -33.45999999999999; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:44:11
+Episode no = 13870; won: False; Q(s,a) = 51.401592; reward = 22.900000000000006; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:45:13
+Episode no = 13880; won: False; Q(s,a) = 51.401592; reward = -90.72000000000014; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:46:15
+Episode no = 13890; won: False; Q(s,a) = 43.216805; reward = -74.68000000000004; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:47:18
+Episode no = 13900; won: False; Q(s,a) = 52.16; reward = -133.64000000000007; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:48:21
+Episode no = 13910; won: False; Q(s,a) = 38.88438; reward = -61.300000000000075; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:49:24
+Episode no = 13920; won: False; Q(s,a) = 34.68254; reward = -0.5599999999999383; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:50:30
+Episode no = 13930; won: False; Q(s,a) = 52.137466; reward = -38.60000000000002; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:51:36
+Episode no = 13940; won: False; Q(s,a) = 45.927246; reward = -33.00000000000006; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:52:40
+Episode no = 13950; won: False; Q(s,a) = 43.97126; reward = -98.88000000000001; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 14:53:44
+Episode no = 13960; won: False; Q(s,a) = 60.991158; reward = -84.54000000000005; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:54:47
+Episode no = 13970; won: False; Q(s,a) = 45.90464; reward = 53.00000000000001; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:55:50
+Episode no = 13980; won: False; Q(s,a) = 50.446465; reward = -56.40000000000007; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:56:52
+Episode no = 13990; won: False; Q(s,a) = 52.42814; reward = -88.94000000000017; and epsilon = 0.0, win percentage = 0.0, 2023-05-13 14:57:58
+Episode no = 14000; won: True; Q(s,a) = 47.771515; reward = 130.38; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 14:59:45
+1Episode no = 14010; won: False; Q(s,a) = 38.74229; reward = -109.65999999999997; and epsilon = 0.398, win percentage = 0.0, loss = 0.25684505701065063, 2023-05-13 15:00:48
+1Episode no = 14020; won: False; Q(s,a) = 28.102617; reward = -195.88000000000008; and epsilon = 0.396, win percentage = 0.0, loss = 0.4670802354812622, 2023-05-13 15:01:51
+1Episode no = 14030; won: False; Q(s,a) = 40.421696; reward = -173.21999999999989; and epsilon = 0.394, win percentage = 0.0, loss = 0.8271989822387695, 2023-05-13 15:02:53
+1Episode no = 14040; won: False; Q(s,a) = 36.93916; reward = -19.660000000000004; and epsilon = 0.392, win percentage = 0.0, loss = 0.35869359970092773, 2023-05-13 15:03:55
+1Episode no = 14050; won: False; Q(s,a) = 24.475086; reward = -111.97999999999995; and epsilon = 0.39, win percentage = 0.0, loss = 0.33014175295829773, 2023-05-13 15:04:56
+1Episode no = 14060; won: False; Q(s,a) = 23.937017; reward = -55.0; and epsilon = 0.388, win percentage = 0.0, loss = 0.9162626266479492, 2023-05-13 15:05:55
+1Episode no = 14070; won: False; Q(s,a) = 36.308735; reward = -133.67999999999995; and epsilon = 0.386, win percentage = 0.0, loss = 0.7208809852600098, 2023-05-13 15:06:55
+1Episode no = 14080; won: False; Q(s,a) = 43.949806; reward = -185.9399999999999; and epsilon = 0.384, win percentage = 0.1, loss = 0.3976821303367615, 2023-05-13 15:07:56
+1Episode no = 14090; won: False; Q(s,a) = 38.874893; reward = -76.59999999999998; and epsilon = 0.382, win percentage = 0.0, loss = 0.9188510775566101, 2023-05-13 15:08:55
+1Episode no = 14100; won: False; Q(s,a) = 39.97897; reward = -154.2600000000001; and epsilon = 0.38, win percentage = 0.1, loss = 1.4126311540603638, 2023-05-13 15:09:55
+1Episode no = 14110; won: True; Q(s,a) = 50.891525; reward = 88.49999999999999; and epsilon = 0.378, win percentage = 0.1, loss = 4.059300899505615, 2023-05-13 15:10:56
+1Episode no = 14120; won: False; Q(s,a) = 23.211544; reward = -39.0; and epsilon = 0.376, win percentage = 0.0, loss = 0.5685042142868042, 2023-05-13 15:11:56
+1Episode no = 14130; won: False; Q(s,a) = 40.22535; reward = -62.94; and epsilon = 0.37400000000000005, win percentage = 0.1, loss = 0.6350652575492859, 2023-05-13 15:12:55
+1Episode no = 14140; won: False; Q(s,a) = 22.972227; reward = -51.0; and epsilon = 0.372, win percentage = 0.1, loss = 0.9285647869110107, 2023-05-13 15:13:55
+1Episode no = 14150; won: False; Q(s,a) = 38.86828; reward = -70.30000000000003; and epsilon = 0.37000000000000005, win percentage = 0.0, loss = 0.44933760166168213, 2023-05-13 15:14:58
+1Episode no = 14160; won: False; Q(s,a) = 23.512192; reward = -41.0; and epsilon = 0.36800000000000005, win percentage = 0.0, loss = 0.37884485721588135, 2023-05-13 15:15:58
+1Episode no = 14170; won: False; Q(s,a) = 33.801235; reward = -51.16000000000004; and epsilon = 0.36600000000000005, win percentage = 0.1, loss = 0.21348917484283447, 2023-05-13 15:16:59
+1Episode no = 14180; won: False; Q(s,a) = 23.192513; reward = -32.0; and epsilon = 0.36400000000000005, win percentage = 0.0, loss = 0.34653109312057495, 2023-05-13 15:17:59
+1Episode no = 14190; won: False; Q(s,a) = 23.672522; reward = -149.9200000000001; and epsilon = 0.36200000000000004, win percentage = 0.0, loss = 0.47623103857040405, 2023-05-13 15:19:02
+1Episode no = 14200; won: False; Q(s,a) = 22.984188; reward = -26.0; and epsilon = 0.36000000000000004, win percentage = 0.0, loss = 0.4117601215839386, 2023-05-13 15:20:01
+1Episode no = 14210; won: False; Q(s,a) = 45.130505; reward = -87.08000000000001; and epsilon = 0.35800000000000004, win percentage = 0.1, loss = 0.3204372525215149, 2023-05-13 15:21:04
+1Episode no = 14220; won: False; Q(s,a) = 34.766666; reward = -69.02; and epsilon = 0.35600000000000004, win percentage = 0.2, loss = 0.8799505829811096, 2023-05-13 15:22:06
+1Episode no = 14230; won: False; Q(s,a) = 32.62837; reward = -127.30000000000015; and epsilon = 0.35400000000000004, win percentage = 0.1, loss = 0.5898700952529907, 2023-05-13 15:23:11
+1Episode no = 14240; won: False; Q(s,a) = 24.832994; reward = -163.45999999999998; and epsilon = 0.35200000000000004, win percentage = 0.0, loss = 0.3876325786113739, 2023-05-13 15:24:14
+1Episode no = 14250; won: False; Q(s,a) = 30.433321; reward = -118.88; and epsilon = 0.35000000000000003, win percentage = 0.2, loss = 0.8352198600769043, 2023-05-13 15:25:17
+1Episode no = 14260; won: True; Q(s,a) = 25.713951; reward = 17.50000000000007; and epsilon = 0.34800000000000003, win percentage = 0.2, loss = 3.477306842803955, 2023-05-13 15:26:22
+1Episode no = 14270; won: False; Q(s,a) = 40.32744; reward = -36.719999999999985; and epsilon = 0.34600000000000003, win percentage = 0.0, loss = 0.3126426339149475, 2023-05-13 15:27:27
+1Episode no = 14280; won: False; Q(s,a) = 41.229904; reward = -115.95999999999998; and epsilon = 0.34400000000000003, win percentage = 0.1, loss = 0.7364686131477356, 2023-05-13 15:28:30
+1Episode no = 14290; won: False; Q(s,a) = 34.59841; reward = -162.66; and epsilon = 0.342, win percentage = 0.0, loss = 1.0082521438598633, 2023-05-13 15:29:33
+1Episode no = 14300; won: False; Q(s,a) = 40.455406; reward = -75.85999999999997; and epsilon = 0.34, win percentage = 0.2, loss = 0.4044911861419678, 2023-05-13 15:30:37
+1Episode no = 14310; won: False; Q(s,a) = 32.190388; reward = -150.94; and epsilon = 0.338, win percentage = 0.1, loss = 1.0729310512542725, 2023-05-13 15:31:40
+1Episode no = 14320; won: False; Q(s,a) = 35.584217; reward = -87.6; and epsilon = 0.336, win percentage = 0.0, loss = 1.1837589740753174, 2023-05-13 15:32:43
+1Episode no = 14330; won: False; Q(s,a) = 34.854176; reward = -91.97999999999993; and epsilon = 0.334, win percentage = 0.2, loss = 0.3614809811115265, 2023-05-13 15:33:48
+1Episode no = 14340; won: False; Q(s,a) = 34.783756; reward = -166.89999999999995; and epsilon = 0.332, win percentage = 0.1, loss = 0.2938409447669983, 2023-05-13 15:34:55
+1Episode no = 14350; won: False; Q(s,a) = 34.23469; reward = -84.8600000000002; and epsilon = 0.33, win percentage = 0.3, loss = 0.19637638330459595, 2023-05-13 15:35:59
+1Episode no = 14360; won: False; Q(s,a) = 40.790318; reward = -150.9600000000001; and epsilon = 0.32800000000000007, win percentage = 0.1, loss = 1.033224105834961, 2023-05-13 15:37:04
+1Episode no = 14370; won: True; Q(s,a) = 40.351597; reward = 86.86000000000001; and epsilon = 0.326, win percentage = 0.2, loss = 1.8717058897018433, 2023-05-13 15:38:08
+1Episode no = 14380; won: False; Q(s,a) = 34.48323; reward = -145.89999999999995; and epsilon = 0.32400000000000007, win percentage = 0.1, loss = 0.8361324071884155, 2023-05-13 15:39:12
+1Episode no = 14390; won: False; Q(s,a) = 34.295216; reward = -81.98; and epsilon = 0.322, win percentage = 0.0, loss = 0.19115234911441803, 2023-05-13 15:40:19
+1Episode no = 14400; won: False; Q(s,a) = 30.310785; reward = -138.10000000000025; and epsilon = 0.32000000000000006, win percentage = 0.1, loss = 0.45262378454208374, 2023-05-13 15:41:25
+1Episode no = 14410; won: False; Q(s,a) = 26.619022; reward = -143.77999999999992; and epsilon = 0.31800000000000006, win percentage = 0.1, loss = 0.5928730964660645, 2023-05-13 15:42:31
+1Episode no = 14420; won: False; Q(s,a) = 49.972748; reward = -14.699999999999994; and epsilon = 0.31600000000000006, win percentage = 0.0, loss = 0.350564569234848, 2023-05-13 15:43:32
+1Episode no = 14430; won: False; Q(s,a) = 46.38802; reward = -102.21999999999997; and epsilon = 0.31400000000000006, win percentage = 0.3, loss = 0.6594432592391968, 2023-05-13 15:44:37
+1Episode no = 14440; won: True; Q(s,a) = 40.43518; reward = 78.74000000000007; and epsilon = 0.31200000000000006, win percentage = 0.4, loss = 1.0358024835586548, 2023-05-13 15:45:41
+1Episode no = 14450; won: False; Q(s,a) = 58.902683; reward = -13.32; and epsilon = 0.31000000000000005, win percentage = 0.0, loss = 0.9093679785728455, 2023-05-13 15:46:47
+1Episode no = 14460; won: False; Q(s,a) = 38.603443; reward = -63.57999999999998; and epsilon = 0.30800000000000005, win percentage = 0.5, loss = 0.5564917325973511, 2023-05-13 15:47:51
+1Episode no = 14470; won: False; Q(s,a) = 36.12963; reward = -92.97999999999999; and epsilon = 0.30600000000000005, win percentage = 0.1, loss = 1.114173412322998, 2023-05-13 15:48:55
+1Episode no = 14480; won: False; Q(s,a) = 40.43397; reward = -106.98000000000008; and epsilon = 0.30400000000000005, win percentage = 0.1, loss = 0.5371646881103516, 2023-05-13 15:49:59
+1Episode no = 14490; won: True; Q(s,a) = 41.930573; reward = 115.18000000000004; and epsilon = 0.30200000000000005, win percentage = 0.3, loss = 0.96913743019104, 2023-05-13 15:51:06
+1Episode no = 14500; won: False; Q(s,a) = 33.567425; reward = -144.45999999999998; and epsilon = 0.30000000000000004, win percentage = 0.0, loss = 0.4864693284034729, 2023-05-13 15:52:11
+1Episode no = 14510; won: False; Q(s,a) = 30.039097; reward = -79.15999999999998; and epsilon = 0.298, win percentage = 0.2, loss = 1.3005088567733765, 2023-05-13 15:53:18
+1Episode no = 14520; won: False; Q(s,a) = 32.445774; reward = -114.14000000000011; and epsilon = 0.296, win percentage = 0.3, loss = 0.9914429187774658, 2023-05-13 15:54:24
+1Episode no = 14530; won: False; Q(s,a) = 28.804062; reward = -63.0999999999999; and epsilon = 0.294, win percentage = 0.4, loss = 0.26162493228912354, 2023-05-13 15:55:29
+1Episode no = 14540; won: False; Q(s,a) = 42.48585; reward = -48.51999999999998; and epsilon = 0.292, win percentage = 0.1, loss = 0.5798419117927551, 2023-05-13 15:56:33
+1Episode no = 14550; won: False; Q(s,a) = 50.011555; reward = 16.420000000000073; and epsilon = 0.29, win percentage = 0.2, loss = 0.6064839363098145, 2023-05-13 15:57:37
+1Episode no = 14560; won: True; Q(s,a) = 50.587196; reward = 50.400000000000055; and epsilon = 0.288, win percentage = 0.2, loss = 0.39259758591651917, 2023-05-13 15:58:44
+1Episode no = 14570; won: False; Q(s,a) = 46.109425; reward = -51.99999999999988; and epsilon = 0.28600000000000003, win percentage = 0.2, loss = 0.9639307260513306, 2023-05-13 15:59:44
+1Episode no = 14580; won: False; Q(s,a) = 26.866516; reward = -85.1; and epsilon = 0.284, win percentage = 0.4, loss = 0.9041123986244202, 2023-05-13 16:00:50
+1Episode no = 14590; won: False; Q(s,a) = 48.572075; reward = -86.97999999999983; and epsilon = 0.28200000000000003, win percentage = 0.3, loss = 0.7435327172279358, 2023-05-13 16:01:55
+1Episode no = 14600; won: True; Q(s,a) = 46.59856; reward = 76.44; and epsilon = 0.27999999999999997, win percentage = 0.6, loss = 1.8349888324737549, 2023-05-13 16:03:00
+1Episode no = 14610; won: True; Q(s,a) = 34.242237; reward = 55.41999999999996; and epsilon = 0.278, win percentage = 0.4, loss = 0.31998392939567566, 2023-05-13 16:04:04
+1Episode no = 14620; won: False; Q(s,a) = 31.7445; reward = -110.86000000000013; and epsilon = 0.27599999999999997, win percentage = 0.5, loss = 1.336003303527832, 2023-05-13 16:05:11
+1Episode no = 14630; won: True; Q(s,a) = 45.259502; reward = 144.04000000000002; and epsilon = 0.274, win percentage = 0.6, loss = 1.0411872863769531, 2023-05-13 16:06:17
+1Episode no = 14640; won: False; Q(s,a) = 43.432228; reward = 56.83999999999985; and epsilon = 0.27199999999999996, win percentage = 0.6, loss = 0.5827993154525757, 2023-05-13 16:07:20
+1Episode no = 14650; won: False; Q(s,a) = 32.492886; reward = -112.97999999999996; and epsilon = 0.27, win percentage = 0.5, loss = 0.6053920984268188, 2023-05-13 16:08:27
+1Episode no = 14660; won: False; Q(s,a) = 48.383625; reward = -43.12000000000003; and epsilon = 0.26799999999999996, win percentage = 0.5, loss = 0.9939501285552979, 2023-05-13 16:09:33
+1Episode no = 14670; won: False; Q(s,a) = 48.358105; reward = -27.919999999999995; and epsilon = 0.266, win percentage = 0.5, loss = 0.3471839129924774, 2023-05-13 16:10:38
+1Episode no = 14680; won: False; Q(s,a) = 46.985607; reward = -13.859999999999948; and epsilon = 0.26399999999999996, win percentage = 0.4, loss = 0.7730741500854492, 2023-05-13 16:11:42
+1Episode no = 14690; won: False; Q(s,a) = 39.086124; reward = -40.639999999999944; and epsilon = 0.262, win percentage = 0.1, loss = 0.5212052464485168, 2023-05-13 16:12:45
+1Episode no = 14700; won: False; Q(s,a) = 41.965794; reward = -35.79999999999993; and epsilon = 0.26, win percentage = 0.1, loss = 0.4855763912200928, 2023-05-13 16:13:48
+1Episode no = 14710; won: False; Q(s,a) = 47.81623; reward = -36.68; and epsilon = 0.258, win percentage = 0.2, loss = 2.1564550399780273, 2023-05-13 16:14:52
+1Episode no = 14720; won: True; Q(s,a) = 47.498222; reward = 49.61999999999993; and epsilon = 0.256, win percentage = 0.5, loss = 0.8180415034294128, 2023-05-13 16:15:56
+1Episode no = 14730; won: False; Q(s,a) = 32.73839; reward = -28.13999999999993; and epsilon = 0.254, win percentage = 0.1, loss = 0.5781381130218506, 2023-05-13 16:17:01
+1Episode no = 14740; won: True; Q(s,a) = 50.38902; reward = 112.96000000000001; and epsilon = 0.252, win percentage = 0.4, loss = 0.3743327856063843, 2023-05-13 16:18:10
+1Episode no = 14750; won: True; Q(s,a) = 44.663868; reward = 0.5999999999999801; and epsilon = 0.25, win percentage = 0.6, loss = 0.4453118145465851, 2023-05-13 16:19:15
+1Episode no = 14760; won: True; Q(s,a) = 37.462006; reward = 115.77999999999997; and epsilon = 0.248, win percentage = 0.4, loss = 0.6765036582946777, 2023-05-13 16:20:16
+1Episode no = 14770; won: False; Q(s,a) = 27.694746; reward = -71.94000000000007; and epsilon = 0.246, win percentage = 0.2, loss = 0.5241686105728149, 2023-05-13 16:21:22
+1Episode no = 14780; won: True; Q(s,a) = 46.778385; reward = 43.43999999999995; and epsilon = 0.244, win percentage = 0.5, loss = 0.5517127513885498, 2023-05-13 16:22:27
+1Episode no = 14790; won: False; Q(s,a) = 23.30178; reward = -63.640000000000114; and epsilon = 0.242, win percentage = 0.5, loss = 0.5900061726570129, 2023-05-13 16:23:32
+1Episode no = 14800; won: True; Q(s,a) = 44.86183; reward = 135.38; and epsilon = 0.24, win percentage = 0.7, loss = 0.34662944078445435, 2023-05-13 16:24:39
+1Episode no = 14810; won: True; Q(s,a) = 56.41702; reward = 117.62000000000003; and epsilon = 0.238, win percentage = 0.5, loss = 1.3730723857879639, 2023-05-13 16:25:46
+1Episode no = 14820; won: True; Q(s,a) = 34.981533; reward = 123.08000000000004; and epsilon = 0.23600000000000004, win percentage = 0.4, loss = 0.6404135227203369, 2023-05-13 16:26:56
+1Episode no = 14830; won: False; Q(s,a) = 26.303629; reward = -117.39999999999995; and epsilon = 0.23399999999999999, win percentage = 0.3, loss = 3.6873631477355957, 2023-05-13 16:28:00
+1Episode no = 14840; won: False; Q(s,a) = 33.839928; reward = -131.70000000000007; and epsilon = 0.23200000000000004, win percentage = 0.6, loss = 0.6707906723022461, 2023-05-13 16:29:07
+1Episode no = 14850; won: False; Q(s,a) = 44.11262; reward = -21.579999999999977; and epsilon = 0.22999999999999998, win percentage = 0.4, loss = 0.4593505561351776, 2023-05-13 16:30:13
+1Episode no = 14860; won: False; Q(s,a) = 50.906548; reward = -19.01999999999999; and epsilon = 0.22800000000000004, win percentage = 0.6, loss = 0.2374897003173828, 2023-05-13 16:31:18
+1Episode no = 14870; won: True; Q(s,a) = 48.92511; reward = 122.67999999999996; and epsilon = 0.22599999999999998, win percentage = 0.9, loss = 1.0860075950622559, 2023-05-13 16:32:26
+1Episode no = 14880; won: True; Q(s,a) = 49.61471; reward = 110.02000000000001; and epsilon = 0.22400000000000003, win percentage = 0.5, loss = 0.645380437374115, 2023-05-13 16:33:33
+1Episode no = 14890; won: False; Q(s,a) = 38.3611; reward = -12.35999999999998; and epsilon = 0.22199999999999998, win percentage = 0.4, loss = 1.2494666576385498, 2023-05-13 16:34:38
+1Episode no = 14900; won: False; Q(s,a) = 27.960026; reward = -61.48000000000002; and epsilon = 0.22000000000000003, win percentage = 0.5, loss = 0.858098030090332, 2023-05-13 16:35:46
+1Episode no = 14910; won: True; Q(s,a) = 37.313557; reward = -4.060000000000045; and epsilon = 0.21799999999999997, win percentage = 0.6, loss = 0.6552565693855286, 2023-05-13 16:36:53
+1Episode no = 14920; won: False; Q(s,a) = 42.352474; reward = -55.75999999999998; and epsilon = 0.21600000000000003, win percentage = 0.5, loss = 0.2860056459903717, 2023-05-13 16:37:59
+1Episode no = 14930; won: True; Q(s,a) = 46.318813; reward = 189.79999999999993; and epsilon = 0.21399999999999997, win percentage = 0.5, loss = 0.34330978989601135, 2023-05-13 16:39:04
+1Episode no = 14940; won: True; Q(s,a) = 45.92732; reward = 114.26000000000002; and epsilon = 0.21200000000000002, win percentage = 0.6, loss = 1.0789557695388794, 2023-05-13 16:40:13
+1Episode no = 14950; won: False; Q(s,a) = 41.664867; reward = -24.779999999999976; and epsilon = 0.21000000000000002, win percentage = 0.3, loss = 0.40800559520721436, 2023-05-13 16:41:19
+1Episode no = 14960; won: False; Q(s,a) = 25.808933; reward = -86.66000000000001; and epsilon = 0.20800000000000002, win percentage = 0.9, loss = 0.46289199590682983, 2023-05-13 16:42:23
+1Episode no = 14970; won: True; Q(s,a) = 43.534042; reward = 115.86000000000001; and epsilon = 0.20600000000000002, win percentage = 0.6, loss = 0.596957802772522, 2023-05-13 16:43:31
+1Episode no = 14980; won: False; Q(s,a) = 47.172176; reward = 37.799999999999976; and epsilon = 0.20400000000000001, win percentage = 0.5, loss = 0.45799267292022705, 2023-05-13 16:44:37
+1Episode no = 14990; won: True; Q(s,a) = 49.46729; reward = 200.06000000000003; and epsilon = 0.202, win percentage = 0.6, loss = 0.6738044023513794, 2023-05-13 16:45:43
+1Episode no = 15000; won: False; Q(s,a) = 41.779987; reward = -24.880000000000123; and epsilon = 0.2, win percentage = 0.5, loss = 0.32796937227249146, 2023-05-13 16:47:12
+Episode no = 14010; won: True; Q(s,a) = 33.788975; reward = 173.0; and epsilon = 0.0, win percentage = 1.0, 2023-05-13 15:00:48
+Episode no = 14020; won: True; Q(s,a) = 52.928192; reward = 6.020000000000039; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 15:01:51
+Episode no = 14030; won: True; Q(s,a) = 36.9071; reward = 128.54; and epsilon = 0.0, win percentage = 0.9, 2023-05-13 15:02:53
+Episode no = 14040; won: True; Q(s,a) = 45.507107; reward = 162.24; and epsilon = 0.0, win percentage = 0.9, 2023-05-13 15:03:55
+Episode no = 14050; won: True; Q(s,a) = 38.29755; reward = 50.44000000000004; and epsilon = 0.0, win percentage = 0.9, 2023-05-13 15:04:56
+Episode no = 14060; won: False; Q(s,a) = 26.270302; reward = 0.0; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 15:05:55
+Episode no = 14070; won: True; Q(s,a) = 45.721806; reward = 194.48000000000002; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 15:06:55
+Episode no = 14080; won: True; Q(s,a) = 41.68699; reward = 161.44; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 15:07:56
+Episode no = 14090; won: True; Q(s,a) = 48.468697; reward = 169.12; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 15:08:55
+Episode no = 14100; won: True; Q(s,a) = 42.180965; reward = 136.68; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 15:09:55
+Episode no = 14110; won: False; Q(s,a) = 33.263268; reward = 20.68; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 15:10:56
+Episode no = 14120; won: False; Q(s,a) = 26.538115; reward = 0.0; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 15:11:56
+Episode no = 14130; won: True; Q(s,a) = 44.33848; reward = 125.97999999999999; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 15:12:55
+Episode no = 14140; won: False; Q(s,a) = 25.408997; reward = 0.0; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 15:13:55
+Episode no = 14150; won: True; Q(s,a) = 44.420963; reward = 207.34; and epsilon = 0.0, win percentage = 1.0, 2023-05-13 15:14:58
+Episode no = 14160; won: False; Q(s,a) = 24.83659; reward = 0.0; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 15:15:58
+Episode no = 14170; won: True; Q(s,a) = 44.346508; reward = 153.94; and epsilon = 0.0, win percentage = 0.8, 2023-05-13 15:16:59
+Episode no = 14180; won: False; Q(s,a) = 26.538115; reward = 0.0; and epsilon = 0.0, win percentage = 0.8, 2023-05-13 15:17:59
+Episode no = 14190; won: True; Q(s,a) = 46.086613; reward = 146.44; and epsilon = 0.0, win percentage = 1.0, 2023-05-13 15:19:02
+Episode no = 14200; won: False; Q(s,a) = 24.857704; reward = 0.0; and epsilon = 0.0, win percentage = 0.8, 2023-05-13 15:20:02
+Episode no = 14210; won: True; Q(s,a) = 47.443203; reward = 175.45999999999998; and epsilon = 0.0, win percentage = 0.8, 2023-05-13 15:21:04
+Episode no = 14220; won: True; Q(s,a) = 45.0819; reward = 193.56000000000003; and epsilon = 0.0, win percentage = 0.8, 2023-05-13 15:22:06
+Episode no = 14230; won: True; Q(s,a) = 42.451267; reward = 193.77999999999997; and epsilon = 0.0, win percentage = 0.8, 2023-05-13 15:23:11
+Episode no = 14240; won: True; Q(s,a) = 41.98495; reward = 189.51999999999998; and epsilon = 0.0, win percentage = 0.8, 2023-05-13 15:24:14
+Episode no = 14250; won: True; Q(s,a) = 43.74581; reward = 105.44000000000001; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 15:25:17
+Episode no = 14260; won: False; Q(s,a) = 43.41208; reward = -22.479999999999972; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 15:26:22
+Episode no = 14270; won: False; Q(s,a) = 50.593487; reward = 24.40000000000001; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 15:27:27
+Episode no = 14280; won: True; Q(s,a) = 41.891434; reward = 111.32000000000001; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 15:28:30
+Episode no = 14290; won: True; Q(s,a) = 41.638393; reward = 195.01999999999998; and epsilon = 0.0, win percentage = 1.0, 2023-05-13 15:29:33
+Episode no = 14300; won: True; Q(s,a) = 43.502228; reward = 146.44; and epsilon = 0.0, win percentage = 0.8, 2023-05-13 15:30:37
+Episode no = 14310; won: True; Q(s,a) = 41.105244; reward = 200.76000000000002; and epsilon = 0.0, win percentage = 0.9, 2023-05-13 15:31:40
+Episode no = 14320; won: True; Q(s,a) = 44.47807; reward = 122.45999999999992; and epsilon = 0.0, win percentage = 1.0, 2023-05-13 15:32:43
+Episode no = 14330; won: True; Q(s,a) = 44.821556; reward = 191.16; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 15:33:48
+Episode no = 14340; won: True; Q(s,a) = 43.517143; reward = 147.32; and epsilon = 0.0, win percentage = 0.9, 2023-05-13 15:34:55
+Episode no = 14350; won: True; Q(s,a) = 42.126106; reward = 164.98000000000002; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 15:35:59
+Episode no = 14360; won: True; Q(s,a) = 41.590443; reward = 161.32; and epsilon = 0.0, win percentage = 0.8, 2023-05-13 15:37:04
+Episode no = 14370; won: False; Q(s,a) = 39.63279; reward = -69.42000000000002; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 15:38:08
+Episode no = 14380; won: True; Q(s,a) = 41.7888; reward = 138.86; and epsilon = 0.0, win percentage = 0.9, 2023-05-13 15:39:12
+Episode no = 14390; won: True; Q(s,a) = 41.832935; reward = 141.16000000000003; and epsilon = 0.0, win percentage = 0.8, 2023-05-13 15:40:19
+Episode no = 14400; won: True; Q(s,a) = 41.89761; reward = 220.69999999999993; and epsilon = 0.0, win percentage = 0.9, 2023-05-13 15:41:25
+Episode no = 14410; won: False; Q(s,a) = 44.742313; reward = -119.69999999999987; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 15:42:31
+Episode no = 14420; won: True; Q(s,a) = 41.326176; reward = 161.48000000000002; and epsilon = 0.0, win percentage = 1.0, 2023-05-13 15:43:32
+Episode no = 14430; won: True; Q(s,a) = 54.144417; reward = 188.16; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 15:44:37
+Episode no = 14440; won: False; Q(s,a) = 46.762714; reward = -51.3; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 15:45:41
+Episode no = 14450; won: True; Q(s,a) = 46.14699; reward = 220.66; and epsilon = 0.0, win percentage = 0.9, 2023-05-13 15:46:47
+Episode no = 14460; won: True; Q(s,a) = 49.359592; reward = 248.04000000000002; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 15:47:51
+Episode no = 14470; won: True; Q(s,a) = 43.264988; reward = 114.04; and epsilon = 0.0, win percentage = 0.8, 2023-05-13 15:48:55
+Episode no = 14480; won: True; Q(s,a) = 41.6265; reward = 189.35999999999993; and epsilon = 0.0, win percentage = 0.9, 2023-05-13 15:49:59
+Episode no = 14490; won: False; Q(s,a) = 45.8128; reward = -20.600000000000012; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 15:51:06
+Episode no = 14500; won: True; Q(s,a) = 45.992523; reward = 273.03999999999996; and epsilon = 0.0, win percentage = 0.9, 2023-05-13 15:52:11
+Episode no = 14510; won: True; Q(s,a) = 50.430416; reward = 230.9; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 15:53:18
+Episode no = 14520; won: True; Q(s,a) = 47.097332; reward = 93.48; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 15:54:24
+Episode no = 14530; won: True; Q(s,a) = 45.24817; reward = 135.07999999999998; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 15:55:29
+Episode no = 14540; won: True; Q(s,a) = 45.290794; reward = 132.82; and epsilon = 0.0, win percentage = 0.8, 2023-05-13 15:56:33
+Episode no = 14550; won: False; Q(s,a) = 43.4958; reward = 55.06000000000001; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 15:57:37
+Episode no = 14560; won: False; Q(s,a) = 44.20006; reward = -33.73999999999988; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 15:58:44
+Episode no = 14570; won: True; Q(s,a) = 47.043392; reward = 197.26; and epsilon = 0.0, win percentage = 0.8, 2023-05-13 15:59:44
+Episode no = 14580; won: True; Q(s,a) = 45.50379; reward = 177.6; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 16:00:50
+Episode no = 14590; won: True; Q(s,a) = 44.956734; reward = 59.07999999999998; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 16:01:55
+Episode no = 14600; won: False; Q(s,a) = 49.0572; reward = -73.05999999999999; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 16:03:01
+Episode no = 14610; won: False; Q(s,a) = 45.905476; reward = -82.35999999999997; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 16:04:04
+Episode no = 14620; won: True; Q(s,a) = 44.980923; reward = 227.35999999999999; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 16:05:11
+Episode no = 14630; won: False; Q(s,a) = 46.452362; reward = 66.28000000000003; and epsilon = 0.0, win percentage = 0.4, 2023-05-13 16:06:17
+Episode no = 14640; won: False; Q(s,a) = 46.416836; reward = 136.61999999999995; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 16:07:20
+Episode no = 14650; won: True; Q(s,a) = 42.5383; reward = 176.28; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 16:08:27
+Episode no = 14660; won: False; Q(s,a) = 42.424213; reward = -6.239999999999981; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 16:09:33
+Episode no = 14670; won: True; Q(s,a) = 44.919537; reward = 207.75999999999993; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 16:10:38
+Episode no = 14680; won: True; Q(s,a) = 44.73131; reward = 224.33999999999997; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 16:11:42
+Episode no = 14690; won: True; Q(s,a) = 45.66547; reward = 139.52; and epsilon = 0.0, win percentage = 0.8, 2023-05-13 16:12:45
+Episode no = 14700; won: True; Q(s,a) = 52.166363; reward = 189.28000000000003; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 16:13:48
+Episode no = 14710; won: True; Q(s,a) = 42.950157; reward = 190.05999999999997; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 16:14:52
+Episode no = 14720; won: False; Q(s,a) = 40.519577; reward = -59.240000000000045; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 16:15:56
+Episode no = 14730; won: True; Q(s,a) = 45.659775; reward = 117.39999999999998; and epsilon = 0.0, win percentage = 0.8, 2023-05-13 16:17:01
+Episode no = 14740; won: False; Q(s,a) = 48.267838; reward = 27.140000000000015; and epsilon = 0.0, win percentage = 0.4, 2023-05-13 16:18:10
+Episode no = 14750; won: False; Q(s,a) = 40.702667; reward = -15.71999999999994; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 16:19:15
+Episode no = 14760; won: False; Q(s,a) = 47.653576; reward = -26.839999999999982; and epsilon = 0.0, win percentage = 0.4, 2023-05-13 16:20:16
+Episode no = 14770; won: True; Q(s,a) = 38.90487; reward = 63.84000000000005; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 16:21:22
+Episode no = 14780; won: False; Q(s,a) = 44.854813; reward = -17.980000000000015; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 16:22:27
+Episode no = 14790; won: True; Q(s,a) = 45.950336; reward = 198.81999999999996; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 16:23:32
+Episode no = 14800; won: False; Q(s,a) = 42.93562; reward = -104.71999999999989; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 16:24:40
+Episode no = 14810; won: False; Q(s,a) = 45.06261; reward = -51.240000000000045; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 16:25:46
+Episode no = 14820; won: False; Q(s,a) = 47.956684; reward = 66.29999999999984; and epsilon = 0.0, win percentage = 0.4, 2023-05-13 16:26:56
+Episode no = 14830; won: True; Q(s,a) = 63.6536; reward = 67.07999999999996; and epsilon = 0.0, win percentage = 0.7, 2023-05-13 16:28:00
+Episode no = 14840; won: True; Q(s,a) = 47.021935; reward = 153.94000000000003; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 16:29:07
+Episode no = 14850; won: False; Q(s,a) = 44.24805; reward = 11.839999999999964; and epsilon = 0.0, win percentage = 0.4, 2023-05-13 16:30:13
+Episode no = 14860; won: True; Q(s,a) = 43.124443; reward = 208.62; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 16:31:18
+Episode no = 14870; won: False; Q(s,a) = 48.25049; reward = -79.13999999999989; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 16:32:26
+Episode no = 14880; won: False; Q(s,a) = 44.666172; reward = -24.639999999999887; and epsilon = 0.0, win percentage = 0.4, 2023-05-13 16:33:33
+Episode no = 14890; won: True; Q(s,a) = 42.67133; reward = 187.54000000000002; and epsilon = 0.0, win percentage = 0.6, 2023-05-13 16:34:38
+Episode no = 14900; won: True; Q(s,a) = 40.607906; reward = 78.01999999999992; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 16:35:46
+Episode no = 14910; won: False; Q(s,a) = 42.631516; reward = 14.819999999999974; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 16:36:53
+Episode no = 14920; won: True; Q(s,a) = 44.67571; reward = 99.52000000000001; and epsilon = 0.0, win percentage = 0.4, 2023-05-13 16:37:59
+Episode no = 14930; won: False; Q(s,a) = 41.00394; reward = -22.640000000000036; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 16:39:04
+Episode no = 14940; won: False; Q(s,a) = 44.27474; reward = 20.90000000000002; and epsilon = 0.0, win percentage = 0.2, 2023-05-13 16:40:13
+Episode no = 14950; won: False; Q(s,a) = 43.837864; reward = -14.719999999999914; and epsilon = 0.0, win percentage = 0.5, 2023-05-13 16:41:19
+Episode no = 14960; won: True; Q(s,a) = 50.675663; reward = 211.89999999999998; and epsilon = 0.0, win percentage = 0.1, 2023-05-13 16:42:23
+Episode no = 14970; won: False; Q(s,a) = 45.08787; reward = -51.85999999999994; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 16:43:31
+Episode no = 14980; won: False; Q(s,a) = 46.13653; reward = 42.14000000000002; and epsilon = 0.0, win percentage = 0.4, 2023-05-13 16:44:37
+Episode no = 14990; won: False; Q(s,a) = 43.48088; reward = 50.26000000000001; and epsilon = 0.0, win percentage = 0.4, 2023-05-13 16:45:43
+Episode no = 15000; won: True; Q(s,a) = 47.3413; reward = 151.08; and epsilon = 0.0, win percentage = 0.3, 2023-05-13 16:47:32
