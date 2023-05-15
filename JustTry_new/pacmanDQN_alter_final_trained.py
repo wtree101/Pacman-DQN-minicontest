@@ -92,11 +92,11 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
         self.episode_number = 0
         if(model_trained == True):
             if (self.index==0 or self.index==1):
-                self.policy_net = torch.load('pacman_policy_net_offense_global_511.pt',map_location=self.device).to(self.device)
-                self.target_net = torch.load('pacman_target_net_offense_global_511.pt',map_location=self.device).to(self.device)
+                self.policy_net = torch.load('pacman_policy_net_offense.pt',map_location=self.device).to(self.device)
+                self.target_net = torch.load('pacman_target_net_offense.pt',map_location=self.device).to(self.device)
             else:
-                self.policy_net = torch.load('pacman_policy_net_defense_global_511.pt',map_location=self.device).to(self.device)
-                self.target_net = torch.load('pacman_target_net_defense_global_511.pt',map_location=self.device).to(self.device)
+                self.policy_net = torch.load('pacman_policy_net_defense.pt',map_location=self.device).to(self.device)
+                self.target_net = torch.load('pacman_target_net_defense.pt',map_location=self.device).to(self.device)
             self.replay_mem = deque()
         else:
             if tuned_from_network == True:

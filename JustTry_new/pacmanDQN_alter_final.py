@@ -170,9 +170,9 @@ class PacmanDQN(PacmanUtils_2,OffensiveReflexAgent):
 		
 		# open file to store information
         if(self.index==0 or self.index==1):
-            self.f= open("data_dqn_512_offense_alter.txt","a")
+            self.f= open("data_dqn_513_offense_alter.txt","a")
         else:
-            self.f= open("data_dqn_512_defense_alter.txt","a")
+            self.f= open("data_dqn_513_defense_alter.txt","a")
         self.startEpisode()
     
     
